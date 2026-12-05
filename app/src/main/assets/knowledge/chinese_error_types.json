@@ -1,0 +1,152 @@
+{
+  "id": "primary-chinese-errors-v1",
+  "name": "小学语文错误类型",
+  "subject": "语文",
+  "version": "1.0",
+  "status": "初稿，待教学样本验证",
+  "usage": "与同科知识点合并为一个知识库；不是第二个独立学科库。每题总标签最多三个，优先一个知识点加一个最有证据的错误类型。",
+  "rules": [
+    "只标有可见证据的错误，不推断动机、能力或注意力。",
+    "无法确认的题目保持待确认，不强行分类。",
+    "不使用“粗心”“基础差”“不会”等笼统标签。",
+    "参考答案措辞不同不等于错误；合理等价答案应认可。"
+  ],
+  "tags": [
+    {
+      "id": "ERR.chinese.pronunciation",
+      "name": "字音辨读错误",
+      "kind": "error",
+      "subject": "语文",
+      "definition": "拼音、声调或多音字读音与具体语境不符。",
+      "evidence_rule": "标明错误读音及语境中的正确读音。"
+    },
+    {
+      "id": "ERR.chinese.character",
+      "name": "字形书写或辨析错误",
+      "kind": "error",
+      "subject": "语文",
+      "definition": "错别字、形近字混淆或可辨认的笔画结构错误。",
+      "evidence_rule": "字迹无法辨认时标待确认，不推断为字形错误。"
+    },
+    {
+      "id": "ERR.chinese.word_meaning",
+      "name": "词义理解错误",
+      "kind": "error",
+      "subject": "语文",
+      "definition": "误解词语在当前句子中的含义。",
+      "evidence_rule": "需有上下文依据；仅写错字不归此类。"
+    },
+    {
+      "id": "ERR.chinese.word_usage",
+      "name": "词语搭配或使用错误",
+      "kind": "error",
+      "subject": "语文",
+      "definition": "用词、搭配、近反义词选择或成语使用不符合语境。",
+      "evidence_rule": "含义解释错误归词义理解；实际使用不当归此类。"
+    },
+    {
+      "id": "ERR.chinese.sentence_structure",
+      "name": "句子结构错误",
+      "kind": "error",
+      "subject": "语文",
+      "definition": "句子成分残缺、语序不当、搭配不当或句式转换破坏原意。",
+      "evidence_rule": "定位到具体句子及结构问题。"
+    },
+    {
+      "id": "ERR.chinese.punctuation",
+      "name": "标点使用错误",
+      "kind": "error",
+      "subject": "语文",
+      "definition": "标点遗漏、误用或位置错误。",
+      "evidence_rule": "只有可见标点问题时使用。"
+    },
+    {
+      "id": "ERR.chinese.recitation",
+      "name": "背诵默写内容错误",
+      "kind": "error",
+      "subject": "语文",
+      "definition": "要求背诵默写的内容出现漏句、添句、错序或内容替换。",
+      "evidence_rule": "单个错别字优先用字形错误；无证据不推断背诵不熟。"
+    },
+    {
+      "id": "ERR.chinese.explicit_information",
+      "name": "显性信息提取错误",
+      "kind": "error",
+      "subject": "语文",
+      "definition": "原文直接给出的时间、地点、人物、事件等被误取或遗漏。",
+      "evidence_rule": "答案可从原文直接定位；需推断的信息归推断错误。"
+    },
+    {
+      "id": "ERR.chinese.reference",
+      "name": "指代或句间关系理解错误",
+      "kind": "error",
+      "subject": "语文",
+      "definition": "误判代词所指或句段间因果、转折、顺序等关系。",
+      "evidence_rule": "标出相关词句和关系。"
+    },
+    {
+      "id": "ERR.chinese.inference",
+      "name": "阅读推断依据不足或错误",
+      "kind": "error",
+      "subject": "语文",
+      "definition": "推断人物心理、原因或隐含信息时违背原文或缺少依据。",
+      "evidence_rule": "不把不同但有依据的合理理解判错。"
+    },
+    {
+      "id": "ERR.chinese.summary",
+      "name": "概括要点遗漏或失准",
+      "kind": "error",
+      "subject": "语文",
+      "definition": "概括段意、主要内容或中心时遗漏关键要素、主次颠倒或过度泛化。",
+      "evidence_rule": "与题目要求及原文核对，不能只按参考答案措辞判断。"
+    },
+    {
+      "id": "ERR.chinese.expression_effect",
+      "name": "表达方法或作用分析错误",
+      "kind": "error",
+      "subject": "语文",
+      "definition": "修辞、描写方法辨认错误，或作用分析与具体语句无关。",
+      "evidence_rule": "区分术语判断与作用解释，可在记录中指出具体问题。"
+    },
+    {
+      "id": "ERR.chinese.answer_evidence",
+      "name": "答案缺少依据或说明",
+      "kind": "error",
+      "subject": "语文",
+      "definition": "题目要求结合原文、举例或说明理由，回答却只有结论。",
+      "evidence_rule": "题目未要求解释且结论足够时不使用。"
+    },
+    {
+      "id": "ERR.chinese.task_requirement",
+      "name": "答题要求执行错误",
+      "kind": "error",
+      "subject": "语文",
+      "definition": "漏答小问，未按要求选项、字数、对象或形式作答。",
+      "evidence_rule": "需要明确题目要求与可见作答的冲突，不能推断未读题。"
+    },
+    {
+      "id": "ERR.chinese.composition_focus",
+      "name": "习作偏题或中心不清",
+      "kind": "error",
+      "subject": "语文",
+      "definition": "习作主题、材料或表达重点偏离题目要求。",
+      "evidence_rule": "仅在有完整题目和足够习作内容时判断。"
+    },
+    {
+      "id": "ERR.chinese.composition_organization",
+      "name": "习作组织或衔接问题",
+      "kind": "error",
+      "subject": "语文",
+      "definition": "叙述顺序混乱、段落衔接断裂或前后内容矛盾。",
+      "evidence_rule": "必须定位具体段落，不能凭篇幅短判断。"
+    },
+    {
+      "id": "ERR.chinese.composition_detail",
+      "name": "习作内容支撑不足",
+      "kind": "error",
+      "subject": "语文",
+      "definition": "题目要求具体描写或说明，但关键内容空泛、缺少必要细节。",
+      "evidence_rule": "结合年级和任务要求；不把个人文风偏好当错误。"
+    }
+  ]
+}

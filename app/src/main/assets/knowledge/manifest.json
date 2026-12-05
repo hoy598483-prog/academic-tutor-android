@@ -1,0 +1,11 @@
+{
+  "source": "https://github.com/edu-x-studio/edu-mind-map",
+  "commit": "cf262d88682133fe76dc6b4e976b16621799ab8d",
+  "license": "CC BY-NC 4.0",
+  "topics": 465,
+  "dependencies": 615,
+  "standards": 72,
+  "error_types": 22,
+  "excluded_cross_boundary_edges": 22,
+  "changes": "Filtered by ID prefix, projected registry, separate project error taxonomy. Source text and ID unchanged. Not teacher verified."
+}

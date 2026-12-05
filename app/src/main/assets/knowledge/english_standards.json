@@ -1,0 +1,739 @@
+{
+  "source": {
+    "title": "义务教育英语课程标准（2022年版）",
+    "issuer": "中华人民共和国教育部",
+    "year": 2022,
+    "stage": "义务教育一级至三级；普通高中必修与选择性必修",
+    "note": "义务教育部分是对一级（3–4年级）、二级（5–6年级）和三级（7–9年级）语言知识的公开转述。高中部分是对《普通高中英语课程标准（2017年版2025年修订）》（条文按 2020 年修订版转述，未与 2025 年修订版逐条核对）必修和选择性必修语言知识的公开转述，不是 2022 年另发的高中英语课标，也不是逐页核对的原文。verbatim 为 false，page_or_ref 为「待核」。编号 ces-2022 对应义务教育，ces-2017:H.B 对应高中必修，ces-2017:H.S 对应高中选择性必修，都不是教育部原编号。义务教育部分按人教版新版（根据2022年版课程标准修订）教材单元编排：PEP 三上至五上、六上，Go for it! 七上至九上；五下、六下和九年级其余单元新版未上线，暂按旧版。高中教材按人教版（2019）必修第一至三册、选择性必修第一至四册的通行单元名编排，没有写入页码，册次待核。",
+    "senior": {
+      "title": "普通高中英语课程标准（2017年版2025年修订）",
+      "issuer": "中华人民共和国教育部",
+      "year": 2025,
+      "url": "http://www.moe.gov.cn/srcsite/A26/s8001/202006/t20200603_462199.html",
+      "note": "印发通知见教育部网页。条目正文未与该文件逐页核对，标为待核。必修对应课标中的必修，选择性必修对应课标中的选择性必修。",
+      "revision_note": "2026-10-22 起改引 2025 年日常修订版（2025-10 发布实施）。条目编号 ces-2017:H.* 不变；条文仍按 2017年版2020年修订 文本转述，没有与 2025 年修订版逐条重新核对。url 仍是 2020 年修订版的印发页面。"
+    }
+  },
+  "items": [
+    {
+      "id": "ces-2022:1.PH.01",
+      "domain": "语音",
+      "section": "一级 · 语音",
+      "clause": "(1)",
+      "text": "能按顺序认读英语字母表中的 26 个字母，并能区分同一个字母的大写和小写。",
+      "page_or_ref": "待核",
+      "verbatim": false,
+      "text_status": "公开转述，未与《义务教育英语课程标准（2022年版）》逐页核对"
+    },
+    {
+      "id": "ces-2022:1.PH.02",
+      "domain": "语音",
+      "section": "一级 · 语音",
+      "clause": "(2)",
+      "text": "能区分元音字母 a、e、i、o、u 和常见辅音字母。",
+      "page_or_ref": "待核",
+      "verbatim": false,
+      "text_status": "公开转述，未与《义务教育英语课程标准（2022年版）》逐页核对"
+    },
+    {
+      "id": "ces-2022:1.PH.03",
+      "domain": "语音",
+      "section": "一级 · 语音",
+      "clause": "(3)",
+      "text": "能感知元音字母在重读闭音节中的常见短元音，并用来拼读简单单词。",
+      "page_or_ref": "待核",
+      "verbatim": false,
+      "text_status": "公开转述，未与《义务教育英语课程标准（2022年版）》逐页核对"
+    },
+    {
+      "id": "ces-2022:1.PH.04",
+      "domain": "语音",
+      "section": "一级 · 语音",
+      "clause": "(4)",
+      "text": "能把常见辅音字母和它在单词开头的读音初步对应起来。",
+      "page_or_ref": "待核",
+      "verbatim": false,
+      "text_status": "公开转述，未与《义务教育英语课程标准（2022年版）》逐页核对"
+    },
+    {
+      "id": "ces-2022:1.PH.05",
+      "domain": "语音",
+      "section": "一级 · 语音",
+      "clause": "(5)",
+      "text": "能感知元音字母在开音节中的常见读音，如 a-e、i-e、o-e、u-e。",
+      "page_or_ref": "待核",
+      "verbatim": false,
+      "text_status": "公开转述，未与《义务教育英语课程标准（2022年版）》逐页核对"
+    },
+    {
+      "id": "ces-2022:2.PH.01",
+      "domain": "语音",
+      "section": "二级 · 语音",
+      "clause": "(1)",
+      "text": "能根据已学字母组合和常见开头辅音连缀拼读单词。",
+      "page_or_ref": "待核",
+      "verbatim": false,
+      "text_status": "公开转述，未与《义务教育英语课程标准（2022年版）》逐页核对"
+    },
+    {
+      "id": "ces-2022:2.PH.02",
+      "domain": "语音",
+      "section": "二级 · 语音",
+      "clause": "(2)",
+      "text": "能在朗读中注意句子重音，并区分陈述句和一般疑问句的基本语调。",
+      "page_or_ref": "待核",
+      "verbatim": false,
+      "text_status": "公开转述，未与《义务教育英语课程标准（2022年版）》逐页核对"
+    },
+    {
+      "id": "ces-2022:1.VO.01",
+      "domain": "词汇",
+      "section": "一级 · 词汇",
+      "clause": "(1)",
+      "text": "能在图片和简短语境中认读与问候、颜色、身体、动物、食物、学校、家庭等主题有关的核心单词。一级词表的具体词目以课标附录为准，本条为转述。",
+      "page_or_ref": "待核",
+      "verbatim": false,
+      "text_status": "公开转述，未与《义务教育英语课程标准（2022年版）》逐页核对"
+    },
+    {
+      "id": "ces-2022:2.VO.01",
+      "domain": "词汇",
+      "section": "二级 · 词汇",
+      "clause": "(1)",
+      "text": "能在语境中理解并运用与星期、月份、季节、运动、场所、交通、职业、情绪和计划有关的词汇。二级词表以课标附录为准，本条为转述。",
+      "page_or_ref": "待核",
+      "verbatim": false,
+      "text_status": "公开转述，未与《义务教育英语课程标准（2022年版）》逐页核对"
+    },
+    {
+      "id": "ces-2022:2.VO.02",
+      "domain": "词汇",
+      "section": "二级 · 词汇",
+      "clause": "(2)",
+      "text": "能在句子中区分部分易混词的意义和用法，如 there 与 their、its 与 it's、too 与 two。",
+      "page_or_ref": "待核",
+      "verbatim": false,
+      "text_status": "公开转述，未与《义务教育英语课程标准（2022年版）》逐页核对"
+    },
+    {
+      "id": "ces-2022:1.GR.01",
+      "domain": "语法",
+      "section": "一级 · 语法",
+      "clause": "(1)",
+      "text": "能在句子中运用 am、is、are，构成简单的肯定句，并与 I、you、he、she、it、they 搭配。",
+      "page_or_ref": "待核",
+      "verbatim": false,
+      "text_status": "公开转述，未与《义务教育英语课程标准（2022年版）》逐页核对"
+    },
+    {
+      "id": "ces-2022:1.GR.02",
+      "domain": "语法",
+      "section": "一级 · 语法",
+      "clause": "(2)",
+      "text": "能识别可数名词的单数和复数，并正确使用词尾 -s 或 -es 的常见形式。",
+      "page_or_ref": "待核",
+      "verbatim": false,
+      "text_status": "公开转述，未与《义务教育英语课程标准（2022年版）》逐页核对"
+    },
+    {
+      "id": "ces-2022:1.GR.03",
+      "domain": "语法",
+      "section": "一级 · 语法",
+      "clause": "(3)",
+      "text": "能在句子中运用人称代词主格和常见形容词性物主代词，如 I、you、he、she、my、your、his、her。",
+      "page_or_ref": "待核",
+      "verbatim": false,
+      "text_status": "公开转述，未与《义务教育英语课程标准（2022年版）》逐页核对"
+    },
+    {
+      "id": "ces-2022:1.GR.04",
+      "domain": "语法",
+      "section": "一级 · 语法",
+      "clause": "(4)",
+      "text": "能运用 this、that、these、those 以及方位介词 in、on、under 表示近指、远指和位置。",
+      "page_or_ref": "待核",
+      "verbatim": false,
+      "text_status": "公开转述，未与《义务教育英语课程标准（2022年版）》逐页核对"
+    },
+    {
+      "id": "ces-2022:1.GR.05",
+      "domain": "语法",
+      "section": "一级 · 语法",
+      "clause": "(5)",
+      "text": "能用一般现在时的常见句式表达喜好和拥有，如 I like、Do you like、He has。",
+      "page_or_ref": "待核",
+      "verbatim": false,
+      "text_status": "公开转述，未与《义务教育英语课程标准（2022年版）》逐页核对"
+    },
+    {
+      "id": "ces-2022:1.GR.06",
+      "domain": "语法",
+      "section": "一级 · 语法",
+      "clause": "(6)",
+      "text": "能运用基数词，并用 How many、How old、What time、How much 询问数量、年龄、时刻和价格。",
+      "page_or_ref": "待核",
+      "verbatim": false,
+      "text_status": "公开转述，未与《义务教育英语课程标准（2022年版）》逐页核对"
+    },
+    {
+      "id": "ces-2022:1.GR.07",
+      "domain": "语法",
+      "section": "一级 · 语法",
+      "clause": "(7)",
+      "text": "能理解 Let's 开头的建议句，以及 whose 和名词所有格 's 询问、说明物品属于谁。",
+      "page_or_ref": "待核",
+      "verbatim": false,
+      "text_status": "公开转述，未与《义务教育英语课程标准（2022年版）》逐页核对"
+    },
+    {
+      "id": "ces-2022:2.GR.01",
+      "domain": "语法",
+      "section": "二级 · 语法",
+      "clause": "(1)",
+      "text": "能运用一般现在时描述习惯，包括第三人称单数的动词形式，以及 do、does 引导的疑问句。",
+      "page_or_ref": "待核",
+      "verbatim": false,
+      "text_status": "公开转述，未与《义务教育英语课程标准（2022年版）》逐页核对"
+    },
+    {
+      "id": "ces-2022:2.GR.02",
+      "domain": "语法",
+      "section": "二级 · 语法",
+      "clause": "(2)",
+      "text": "能运用现在进行时描述正在发生的动作，结构是 am、is、are 加动词的 -ing 形式。",
+      "page_or_ref": "待核",
+      "verbatim": false,
+      "text_status": "公开转述，未与《义务教育英语课程标准（2022年版）》逐页核对"
+    },
+    {
+      "id": "ces-2022:2.GR.03",
+      "domain": "语法",
+      "section": "二级 · 语法",
+      "clause": "(3)",
+      "text": "能运用 can 谈论能力，并用 There is、There are 及其疑问形式描述某处有什么。",
+      "page_or_ref": "待核",
+      "verbatim": false,
+      "text_status": "公开转述，未与《义务教育英语课程标准（2022年版）》逐页核对"
+    },
+    {
+      "id": "ces-2022:2.GR.04",
+      "domain": "语法",
+      "section": "二级 · 语法",
+      "clause": "(4)",
+      "text": "能运用频度副词、序数词和 in、on、at 表达作息、日期和月份。",
+      "page_or_ref": "待核",
+      "verbatim": false,
+      "text_status": "公开转述，未与《义务教育英语课程标准（2022年版）》逐页核对"
+    },
+    {
+      "id": "ces-2022:2.GR.05",
+      "domain": "语法",
+      "section": "二级 · 语法",
+      "clause": "(5)",
+      "text": "能运用名词性物主代词 mine、yours、his、hers、ours、theirs 说明物品属于谁。",
+      "page_or_ref": "待核",
+      "verbatim": false,
+      "text_status": "公开转述，未与《义务教育英语课程标准（2022年版）》逐页核对"
+    },
+    {
+      "id": "ces-2022:2.GR.06",
+      "domain": "语法",
+      "section": "二级 · 语法",
+      "clause": "(6)",
+      "text": "能运用 be going to 表达打算或将要做的事。",
+      "page_or_ref": "待核",
+      "verbatim": false,
+      "text_status": "公开转述，未与《义务教育英语课程标准（2022年版）》逐页核对"
+    },
+    {
+      "id": "ces-2022:2.GR.07",
+      "domain": "语法",
+      "section": "二级 · 语法",
+      "clause": "(7)",
+      "text": "能运用祈使句以及 should、must 提出建议或说明规则。",
+      "page_or_ref": "待核",
+      "verbatim": false,
+      "text_status": "公开转述，未与《义务教育英语课程标准（2022年版）》逐页核对"
+    },
+    {
+      "id": "ces-2022:2.GR.08",
+      "domain": "语法",
+      "section": "二级 · 语法",
+      "clause": "(8)",
+      "text": "能运用一般过去时谈论已经发生的事情，包括规则动词 -ed 和常见不规则动词。",
+      "page_or_ref": "待核",
+      "verbatim": false,
+      "text_status": "公开转述，未与《义务教育英语课程标准（2022年版）》逐页核对"
+    },
+    {
+      "id": "ces-2022:2.GR.09",
+      "domain": "语法",
+      "section": "二级 · 语法",
+      "clause": "(9)",
+      "text": "能运用形容词比较级，并用 than 对两者进行比较。",
+      "page_or_ref": "待核",
+      "verbatim": false,
+      "text_status": "公开转述，未与《义务教育英语课程标准（2022年版）》逐页核对"
+    },
+    {
+      "id": "ces-2022:1.FU.01",
+      "domain": "日常表达",
+      "section": "一级 · 日常表达",
+      "clause": "(1)",
+      "text": "能用简单英语问候、告别、致谢，并介绍自己的姓名、年龄和来自哪里。",
+      "page_or_ref": "待核",
+      "verbatim": false,
+      "text_status": "公开转述，未与《义务教育英语课程标准（2022年版）》逐页核对"
+    },
+    {
+      "id": "ces-2022:1.FU.02",
+      "domain": "日常表达",
+      "section": "一级 · 日常表达",
+      "clause": "(2)",
+      "text": "能用简单句型询问和表达颜色、位置、喜好、家庭、时间和价格。",
+      "page_or_ref": "待核",
+      "verbatim": false,
+      "text_status": "公开转述，未与《义务教育英语课程标准（2022年版）》逐页核对"
+    },
+    {
+      "id": "ces-2022:1.FU.03",
+      "domain": "日常表达",
+      "section": "一级 · 日常表达",
+      "clause": "(3)",
+      "text": "能在学校、家里、餐桌和商店等情境中使用常见功能句。",
+      "page_or_ref": "待核",
+      "verbatim": false,
+      "text_status": "公开转述，未与《义务教育英语课程标准（2022年版）》逐页核对"
+    },
+    {
+      "id": "ces-2022:2.FU.01",
+      "domain": "日常表达",
+      "section": "二级 · 日常表达",
+      "clause": "(1)",
+      "text": "能询问和说明课程、作息、日期、季节、能力和正在做的事情。",
+      "page_or_ref": "待核",
+      "verbatim": false,
+      "text_status": "公开转述，未与《义务教育英语课程标准（2022年版）》逐页核对"
+    },
+    {
+      "id": "ces-2022:2.FU.02",
+      "domain": "日常表达",
+      "section": "二级 · 日常表达",
+      "clause": "(2)",
+      "text": "能问路指路、说明出行方式、谈论计划和感受，并给出简单建议。",
+      "page_or_ref": "待核",
+      "verbatim": false,
+      "text_status": "公开转述，未与《义务教育英语课程标准（2022年版）》逐页核对"
+    },
+    {
+      "id": "ces-2022:1.RW.01",
+      "domain": "读写",
+      "section": "一级 · 读写",
+      "clause": "(1)",
+      "text": "能借助文字描述的图片信息认读单词和句子，并选出与图意相符的一句英文。",
+      "page_or_ref": "待核",
+      "verbatim": false,
+      "text_status": "公开转述，未与《义务教育英语课程标准（2022年版）》逐页核对"
+    },
+    {
+      "id": "ces-2022:1.RW.02",
+      "domain": "读写",
+      "section": "一级 · 读写",
+      "clause": "(2)",
+      "text": "能读懂配有明确信息的简短对话或短文，找出人物、颜色、数量或位置。",
+      "page_or_ref": "待核",
+      "verbatim": false,
+      "text_status": "公开转述，未与《义务教育英语课程标准（2022年版）》逐页核对"
+    },
+    {
+      "id": "ces-2022:2.RW.01",
+      "domain": "读写",
+      "section": "二级 · 读写",
+      "clause": "(1)",
+      "text": "能读懂与教材话题有关的简短日记、通知或信件，抓住时间、地点、人物和事件。",
+      "page_or_ref": "待核",
+      "verbatim": false,
+      "text_status": "公开转述，未与《义务教育英语课程标准（2022年版）》逐页核对"
+    },
+    {
+      "id": "ces-2022:2.RW.02",
+      "domain": "读写",
+      "section": "二级 · 读写",
+      "clause": "(2)",
+      "text": "能根据提示选择意思连贯的英文句子，描述人物、计划或过去的一天。",
+      "page_or_ref": "待核",
+      "verbatim": false,
+      "text_status": "公开转述，未与《义务教育英语课程标准（2022年版）》逐页核对"
+    },
+    {
+      "id": "ces-2022:3.PH.01",
+      "domain": "语音",
+      "section": "三级 · 语音",
+      "clause": "(1)",
+      "text": "能识别常见双音节和多音节单词的重音位置，并在朗读时把重音读出来。",
+      "page_or_ref": "待核",
+      "verbatim": false,
+      "text_status": "公开转述，未与《义务教育英语课程标准（2022年版）》三级逐页核对"
+    },
+    {
+      "id": "ces-2022:3.PH.02",
+      "domain": "语音",
+      "section": "三级 · 语音",
+      "clause": "(2)",
+      "text": "能用降调朗读陈述句和特殊疑问句，用升调朗读一般疑问句。",
+      "page_or_ref": "待核",
+      "verbatim": false,
+      "text_status": "公开转述，未与《义务教育英语课程标准（2022年版）》三级逐页核对"
+    },
+    {
+      "id": "ces-2022:3.PH.03",
+      "domain": "语音",
+      "section": "三级 · 语音",
+      "clause": "(3)",
+      "text": "能根据词尾音分辨名词复数和动词第三人称单数 -s、-es 的常见读音。",
+      "page_or_ref": "待核",
+      "verbatim": false,
+      "text_status": "公开转述，未与《义务教育英语课程标准（2022年版）》三级逐页核对"
+    },
+    {
+      "id": "ces-2022:3.PH.04",
+      "domain": "语音",
+      "section": "三级 · 语音",
+      "clause": "(4)",
+      "text": "能根据动词词尾分辨规则动词过去式 -ed 的三种常见读音。",
+      "page_or_ref": "待核",
+      "verbatim": false,
+      "text_status": "公开转述，未与《义务教育英语课程标准（2022年版）》三级逐页核对"
+    },
+    {
+      "id": "ces-2022:3.PH.05",
+      "domain": "语音",
+      "section": "三级 · 语音",
+      "clause": "(5)",
+      "text": "能感知辅音结尾的词与元音开头的词之间的连读，并在短语中初步朗读。",
+      "page_or_ref": "待核",
+      "verbatim": false,
+      "text_status": "公开转述，未与《义务教育英语课程标准（2022年版）》三级逐页核对"
+    },
+    {
+      "id": "ces-2022:3.PH.06",
+      "domain": "语音",
+      "section": "三级 · 语音",
+      "clause": "(6)",
+      "text": "能感知爆破音相邻时的不完全爆破，如 sit down 中的 /t/。",
+      "page_or_ref": "待核",
+      "verbatim": false,
+      "text_status": "公开转述，未与《义务教育英语课程标准（2022年版）》三级逐页核对"
+    },
+    {
+      "id": "ces-2022:3.PH.07",
+      "domain": "语音",
+      "section": "三级 · 语音",
+      "clause": "(7)",
+      "text": "能按意群停顿朗读句子，不把一个意群从中间拆开。",
+      "page_or_ref": "待核",
+      "verbatim": false,
+      "text_status": "公开转述，未与《义务教育英语课程标准（2022年版）》三级逐页核对"
+    },
+    {
+      "id": "ces-2022:3.VO.01",
+      "domain": "词汇",
+      "section": "三级 · 词汇",
+      "clause": "(1)",
+      "text": "能在语境中理解与姓名、家庭、学校、食物、衣物、动物、天气和场所有关的核心词汇。三级词表以课标附录为准，本条为转述。",
+      "page_or_ref": "待核",
+      "verbatim": false,
+      "text_status": "公开转述，未与《义务教育英语课程标准（2022年版）》三级逐页核对"
+    },
+    {
+      "id": "ces-2022:3.VO.02",
+      "domain": "词汇",
+      "section": "三级 · 词汇",
+      "clause": "(2)",
+      "text": "能在语境中理解与习惯、比较、计划、健康、家务、故事和旅行经历有关的词汇。三级词表以课标附录为准，本条为转述。",
+      "page_or_ref": "待核",
+      "verbatim": false,
+      "text_status": "公开转述，未与《义务教育英语课程标准（2022年版）》三级逐页核对"
+    },
+    {
+      "id": "ces-2022:3.VO.03",
+      "domain": "词汇",
+      "section": "三级 · 词汇",
+      "clause": "(3)",
+      "text": "能在语境中理解并初步运用与学习、节日、发明、规则、习俗和环保有关的词汇。三级词表以课标附录为准，本条为转述。",
+      "page_or_ref": "待核",
+      "verbatim": false,
+      "text_status": "公开转述，未与《义务教育英语课程标准（2022年版）》三级逐页核对"
+    },
+    {
+      "id": "ces-2022:3.GR.01",
+      "domain": "语法",
+      "section": "三级 · 语法",
+      "clause": "(1)",
+      "text": "能在句子中正确使用 am、is、are，并区分 have 和 has。",
+      "page_or_ref": "待核",
+      "verbatim": false,
+      "text_status": "公开转述，未与《义务教育英语课程标准（2022年版）》三级逐页核对"
+    },
+    {
+      "id": "ces-2022:3.GR.02",
+      "domain": "语法",
+      "section": "三级 · 语法",
+      "clause": "(2)",
+      "text": "能区分可数名词与不可数名词，使用名词复数、指示代词和形容词性物主代词。",
+      "page_or_ref": "待核",
+      "verbatim": false,
+      "text_status": "公开转述，未与《义务教育英语课程标准（2022年版）》三级逐页核对"
+    },
+    {
+      "id": "ces-2022:3.GR.03",
+      "domain": "语法",
+      "section": "三级 · 语法",
+      "clause": "(3)",
+      "text": "能用一般现在时描述习惯和事实，包括第三人称单数，以及 do、does 引导的疑问句和否定句。",
+      "page_or_ref": "待核",
+      "verbatim": false,
+      "text_status": "公开转述，未与《义务教育英语课程标准（2022年版）》三级逐页核对"
+    },
+    {
+      "id": "ces-2022:3.GR.04",
+      "domain": "语法",
+      "section": "三级 · 语法",
+      "clause": "(4)",
+      "text": "能用现在进行时描述正在发生的动作，结构是 am、is、are 加动词的 -ing 形式。",
+      "page_or_ref": "待核",
+      "verbatim": false,
+      "text_status": "公开转述，未与《义务教育英语课程标准（2022年版）》三级逐页核对"
+    },
+    {
+      "id": "ces-2022:3.GR.05",
+      "domain": "语法",
+      "section": "三级 · 语法",
+      "clause": "(5)",
+      "text": "能用一般过去时叙述过去的事情，包括 was、were、规则动词 -ed 和常见不规则动词，以及 Did 提问。",
+      "page_or_ref": "待核",
+      "verbatim": false,
+      "text_status": "公开转述，未与《义务教育英语课程标准（2022年版）》三级逐页核对"
+    },
+    {
+      "id": "ces-2022:3.GR.06",
+      "domain": "语法",
+      "section": "三级 · 语法",
+      "clause": "(6)",
+      "text": "能用 be going to 表达打算，用 will 表达预测或临时决定。",
+      "page_or_ref": "待核",
+      "verbatim": false,
+      "text_status": "公开转述，未与《义务教育英语课程标准（2022年版）》三级逐页核对"
+    },
+    {
+      "id": "ces-2022:3.GR.07",
+      "domain": "语法",
+      "section": "三级 · 语法",
+      "clause": "(7)",
+      "text": "能用过去进行时描述过去某一时刻正在做的事，并用 when、while 连接两个过去的动作。",
+      "page_or_ref": "待核",
+      "verbatim": false,
+      "text_status": "公开转述，未与《义务教育英语课程标准（2022年版）》三级逐页核对"
+    },
+    {
+      "id": "ces-2022:3.GR.08",
+      "domain": "语法",
+      "section": "三级 · 语法",
+      "clause": "(8)",
+      "text": "能用现在完成时谈论经历和已经发生的事，并正确使用 already、yet、ever、never、been、gone、for 和 since。",
+      "page_or_ref": "待核",
+      "verbatim": false,
+      "text_status": "公开转述，未与《义务教育英语课程标准（2022年版）》三级逐页核对"
+    },
+    {
+      "id": "ces-2022:3.GR.09",
+      "domain": "语法",
+      "section": "三级 · 语法",
+      "clause": "(9)",
+      "text": "能用过去完成时表示在过去某一动作之前已经发生的事，结构是 had 加过去分词。",
+      "page_or_ref": "待核",
+      "verbatim": false,
+      "text_status": "公开转述，未与《义务教育英语课程标准（2022年版）》三级逐页核对"
+    },
+    {
+      "id": "ces-2022:3.GR.10",
+      "domain": "语法",
+      "section": "三级 · 语法",
+      "clause": "(10)",
+      "text": "能使用 can、could、must、should、have to、would 和 might，表示能力、义务、请求、建议或推测。",
+      "page_or_ref": "待核",
+      "verbatim": false,
+      "text_status": "公开转述，未与《义务教育英语课程标准（2022年版）》三级逐页核对"
+    },
+    {
+      "id": "ces-2022:3.GR.11",
+      "domain": "语法",
+      "section": "三级 · 语法",
+      "clause": "(11)",
+      "text": "能使用形容词和副词的比较级、最高级，对两者或三者以上进行比较。",
+      "page_or_ref": "待核",
+      "verbatim": false,
+      "text_status": "公开转述，未与《义务教育英语课程标准（2022年版）》三级逐页核对"
+    },
+    {
+      "id": "ces-2022:3.GR.12",
+      "domain": "语法",
+      "section": "三级 · 语法",
+      "clause": "(12)",
+      "text": "能使用祈使句、感叹句和反意疑问句。",
+      "page_or_ref": "待核",
+      "verbatim": false,
+      "text_status": "公开转述，未与《义务教育英语课程标准（2022年版）》三级逐页核对"
+    },
+    {
+      "id": "ces-2022:3.GR.13",
+      "domain": "语法",
+      "section": "三级 · 语法",
+      "clause": "(13)",
+      "text": "能用 what、where、when、who、why、how、how much、how often 和 how far 获取信息。",
+      "page_or_ref": "待核",
+      "verbatim": false,
+      "text_status": "公开转述，未与《义务教育英语课程标准（2022年版）》三级逐页核对"
+    },
+    {
+      "id": "ces-2022:3.GR.14",
+      "domain": "语法",
+      "section": "三级 · 语法",
+      "clause": "(14)",
+      "text": "能使用动词不定式作宾语、宾语补足语和目的状语，并区分部分动词后接不定式或动名词。",
+      "page_or_ref": "待核",
+      "verbatim": false,
+      "text_status": "公开转述，未与《义务教育英语课程标准（2022年版）》三级逐页核对"
+    },
+    {
+      "id": "ces-2022:3.GR.15",
+      "domain": "语法",
+      "section": "三级 · 语法",
+      "clause": "(15)",
+      "text": "能使用 that、if、whether 和疑问词引导的宾语从句，从句使用陈述语序。",
+      "page_or_ref": "待核",
+      "verbatim": false,
+      "text_status": "公开转述，未与《义务教育英语课程标准（2022年版）》三级逐页核对"
+    },
+    {
+      "id": "ces-2022:3.GR.16",
+      "domain": "语法",
+      "section": "三级 · 语法",
+      "clause": "(16)",
+      "text": "能使用 who、which、that 引导的限制性定语从句修饰人或物。",
+      "page_or_ref": "待核",
+      "verbatim": false,
+      "text_status": "公开转述，未与《义务教育英语课程标准（2022年版）》三级逐页核对"
+    },
+    {
+      "id": "ces-2022:3.GR.17",
+      "domain": "语法",
+      "section": "三级 · 语法",
+      "clause": "(17)",
+      "text": "能使用 because、if、unless、when、although 和 so that 引导状语从句。",
+      "page_or_ref": "待核",
+      "verbatim": false,
+      "text_status": "公开转述，未与《义务教育英语课程标准（2022年版）》三级逐页核对"
+    },
+    {
+      "id": "ces-2022:3.GR.18",
+      "domain": "语法",
+      "section": "三级 · 语法",
+      "clause": "(18)",
+      "text": "能使用一般现在时和一般过去时的被动语态，结构是 be 加过去分词。",
+      "page_or_ref": "待核",
+      "verbatim": false,
+      "text_status": "公开转述，未与《义务教育英语课程标准（2022年版）》三级逐页核对"
+    },
+    {
+      "id": "ces-2022:3.GR.19",
+      "domain": "语法",
+      "section": "三级 · 语法",
+      "clause": "(19)",
+      "text": "能用 There be 和方位介词描述某处有什么、物品在哪里。",
+      "page_or_ref": "待核",
+      "verbatim": false,
+      "text_status": "公开转述，未与《义务教育英语课程标准（2022年版）》三级逐页核对"
+    },
+    {
+      "id": "ces-2022:3.GR.20",
+      "domain": "语法",
+      "section": "三级 · 语法",
+      "clause": "(20)",
+      "text": "能根据时间状语和语境，在一般现在时、一般过去时、一般将来时、进行时和完成时之间作出选择。",
+      "page_or_ref": "待核",
+      "verbatim": false,
+      "text_status": "公开转述，未与《义务教育英语课程标准（2022年版）》三级逐页核对"
+    },
+    {
+      "id": "ces-2022:3.FU.01",
+      "domain": "日常表达",
+      "section": "三级 · 日常表达",
+      "clause": "(1)",
+      "text": "能问候、介绍自己和家人，谈论学科、作息、规则和学校活动。",
+      "page_or_ref": "待核",
+      "verbatim": false,
+      "text_status": "公开转述，未与《义务教育英语课程标准（2022年版）》三级逐页核对"
+    },
+    {
+      "id": "ces-2022:3.FU.02",
+      "domain": "日常表达",
+      "section": "三级 · 日常表达",
+      "clause": "(2)",
+      "text": "能购物、点餐、问路、谈论天气、外貌、动物和正在做的事。",
+      "page_or_ref": "待核",
+      "verbatim": false,
+      "text_status": "公开转述，未与《义务教育英语课程标准（2022年版）》三级逐页核对"
+    },
+    {
+      "id": "ces-2022:3.FU.03",
+      "domain": "日常表达",
+      "section": "三级 · 日常表达",
+      "clause": "(3)",
+      "text": "能发出邀请、接受或拒绝，提出建议，谈论计划和已经发生的经历。",
+      "page_or_ref": "待核",
+      "verbatim": false,
+      "text_status": "公开转述，未与《义务教育英语课程标准（2022年版）》三级逐页核对"
+    },
+    {
+      "id": "ces-2022:3.FU.04",
+      "domain": "日常表达",
+      "section": "三级 · 日常表达",
+      "clause": "(4)",
+      "text": "能表达观点，礼貌提问，说明习俗，并就规则、健康和环保交换看法。",
+      "page_or_ref": "待核",
+      "verbatim": false,
+      "text_status": "公开转述，未与《义务教育英语课程标准（2022年版）》三级逐页核对"
+    },
+    {
+      "id": "ces-2022:3.RW.01",
+      "domain": "读写",
+      "section": "三级 · 读写",
+      "clause": "(1)",
+      "text": "能读懂与教材话题有关的简短文章，找出人物、时间、地点、事件和原因。",
+      "page_or_ref": "待核",
+      "verbatim": false,
+      "text_status": "公开转述，未与《义务教育英语课程标准（2022年版）》三级逐页核对"
+    },
+    {
+      "id": "ces-2022:3.RW.02",
+      "domain": "读写",
+      "section": "三级 · 读写",
+      "clause": "(2)",
+      "text": "能根据上下文，为短文选择意思连贯的词或句子。",
+      "page_or_ref": "待核",
+      "verbatim": false,
+      "text_status": "公开转述，未与《义务教育英语课程标准（2022年版）》三级逐页核对"
+    },
+    {
+      "id": "ces-2022:3.RW.03",
+      "domain": "读写",
+      "section": "三级 · 读写",
+      "clause": "(3)",
+      "text": "能根据要点选择或补全书面表达中的句子，使人称、时态和要点一致。",
+      "page_or_ref": "待核",
+      "verbatim": false,
+      "text_status": "公开转述，未与《义务教育英语课程标准（2022年版）》三级逐页核对"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+数据来源：https://github.com/mmlong818/k12-knowledge-points
+Copyright © 2026 猫叔 (https://github.com/mmlong818/k12-knowledge-points)
+许可：PolyForm Noncommercial 1.0.0 https://polyformproject.org/licenses/noncommercial/1.0.0/
+修改：提取小学语文数学知识点，转换标签字段；错误类型由本项目生成，未经教师审核。

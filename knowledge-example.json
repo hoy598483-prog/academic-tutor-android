@@ -1,0 +1,9 @@
+{
+  "subject": "数学",
+  "id": "math-basic-v1",
+  "name": "数学基础知识库",
+  "tags": [
+    {"id": "math.fraction", "name": "分数运算", "kind": "knowledge"},
+    {"id": "math.calculation-error", "name": "计算错误", "kind": "error"}
+  ]
+}

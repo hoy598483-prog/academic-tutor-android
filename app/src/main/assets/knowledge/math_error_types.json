@@ -1,0 +1,160 @@
+{
+  "id": "primary-math-errors-v1",
+  "name": "小学数学错误类型",
+  "subject": "数学",
+  "version": "1.0",
+  "status": "初稿，待教学样本验证",
+  "usage": "与同科知识点合并为一个知识库；不是第二个独立学科库。每题总标签最多三个，优先一个知识点加一个最有证据的错误类型。",
+  "rules": [
+    "只标有可见证据的错误，不推断动机、能力或注意力。",
+    "无法确认的题目保持待确认，不强行分类。",
+    "不使用“粗心”“基础差”“不会”等笼统标签。",
+    "参考答案措辞不同不等于错误；合理等价答案应认可。"
+  ],
+  "tags": [
+    {
+      "id": "ERR.math.concept",
+      "name": "概念或性质理解错误",
+      "kind": "error",
+      "subject": "数学",
+      "definition": "解答体现对数学概念、定义或性质的错误理解。",
+      "evidence_rule": "要有算式或解释证据；只看到错答案时不能断言概念不懂。"
+    },
+    {
+      "id": "ERR.math.representation",
+      "name": "数或符号表示错误",
+      "kind": "error",
+      "subject": "数学",
+      "definition": "数位、小数点、分数、大小关系或数学符号表示不正确。",
+      "evidence_rule": "若问题在计算过程而非表示方式，归对应计算类型。"
+    },
+    {
+      "id": "ERR.math.arithmetic",
+      "name": "基本计算错误",
+      "kind": "error",
+      "subject": "数学",
+      "definition": "运算方法适用，但可见的加减乘除结果错误。",
+      "evidence_rule": "适用于能定位的计算步骤；不能直接等同于粗心。"
+    },
+    {
+      "id": "ERR.math.algorithm",
+      "name": "计算方法执行错误",
+      "kind": "error",
+      "subject": "数学",
+      "definition": "进退位、竖式、通分、约分等步骤不符合运算法则。",
+      "evidence_rule": "区别于方法正确但单步算错。"
+    },
+    {
+      "id": "ERR.math.operation_order",
+      "name": "运算顺序错误",
+      "kind": "error",
+      "subject": "数学",
+      "definition": "混合运算或括号处理顺序不符合规则。",
+      "evidence_rule": "需看见顺序错误的中间步骤或明确证据。"
+    },
+    {
+      "id": "ERR.math.operation_law",
+      "name": "运算律使用错误",
+      "kind": "error",
+      "subject": "数学",
+      "definition": "交换律、结合律、分配律等使用条件或展开方式错误。",
+      "evidence_rule": "指出具体误用位置。"
+    },
+    {
+      "id": "ERR.math.quantity_relation",
+      "name": "数量关系或列式错误",
+      "kind": "error",
+      "subject": "数学",
+      "definition": "从题意建立的数量关系、算式或方程不成立。",
+      "evidence_rule": "列式正确而计算错误不归此类。"
+    },
+    {
+      "id": "ERR.math.condition",
+      "name": "条件读取或使用错误",
+      "kind": "error",
+      "subject": "数学",
+      "definition": "漏用、多用或误用明确条件，混淆已知量与所求量。",
+      "evidence_rule": "指出哪个条件被误用；不推断学生注意力问题。"
+    },
+    {
+      "id": "ERR.math.unit",
+      "name": "单位或单位换算错误",
+      "kind": "error",
+      "subject": "数学",
+      "definition": "单位遗漏、量纲不匹配或长度面积体积等单位换算错误。",
+      "evidence_rule": "区分单位换算与单纯数值运算。"
+    },
+    {
+      "id": "ERR.math.formula",
+      "name": "公式选择或代入错误",
+      "kind": "error",
+      "subject": "数学",
+      "definition": "使用不适用的公式，或将量代入错误位置。",
+      "evidence_rule": "若源于半径直径等概念混淆且有证据，可同时标概念错误。"
+    },
+    {
+      "id": "ERR.math.geometry",
+      "name": "图形或空间关系判断错误",
+      "kind": "error",
+      "subject": "数学",
+      "definition": "形状特征、位置方向、对称、旋转或立体展开关系判断错误。",
+      "evidence_rule": "图像缺失或不清时不判断。"
+    },
+    {
+      "id": "ERR.math.measurement",
+      "name": "测量或作图执行错误",
+      "kind": "error",
+      "subject": "数学",
+      "definition": "读刻度、选起点、使用工具或按要求作图出现可见错误。",
+      "evidence_rule": "拍照透视造成的长度偏差不能直接判为测量错误。"
+    },
+    {
+      "id": "ERR.math.data",
+      "name": "图表或数据解读错误",
+      "kind": "error",
+      "subject": "数学",
+      "definition": "误读坐标、图例、统计表或条形折线图，或取错数据。",
+      "evidence_rule": "取数正确但计算错误归计算类。"
+    },
+    {
+      "id": "ERR.math.reasoning",
+      "name": "推理依据不足或逻辑错误",
+      "kind": "error",
+      "subject": "数学",
+      "definition": "推理步骤缺必要依据、结论不能由条件推出或举例被当作证明。",
+      "evidence_rule": "小学题按年级要求判断，不额外要求形式化证明。"
+    },
+    {
+      "id": "ERR.math.completeness",
+      "name": "分类枚举或答案不完整",
+      "kind": "error",
+      "subject": "数学",
+      "definition": "分类遗漏、重复计数、漏解或未答全所求项目。",
+      "evidence_rule": "确认任务确实要求多个情况或结果。"
+    },
+    {
+      "id": "ERR.math.approximation",
+      "name": "近似值或精度处理错误",
+      "kind": "error",
+      "subject": "数学",
+      "definition": "四舍五入、保留位数、估算或实际情境取整处理错误。",
+      "evidence_rule": "区分数学取近似和装箱人数等情境取整。"
+    },
+    {
+      "id": "ERR.math.transcription",
+      "name": "抄写或结果转录不一致",
+      "kind": "error",
+      "subject": "数学",
+      "definition": "题目数据、前一步结果或最终答案之间有可见抄录差异。",
+      "evidence_rule": "只描述前后不一致，不推断粗心或记忆问题。"
+    },
+    {
+      "id": "ERR.math.answer_format",
+      "name": "答案格式或表达不合要求",
+      "kind": "error",
+      "subject": "数学",
+      "definition": "结果正确或基本正确，但缺答语、指定形式或必要表达。",
+      "evidence_rule": "只在题目或明确评分要求中存在该要求时使用。"
+    }
+  ]
+}

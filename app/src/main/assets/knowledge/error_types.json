@@ -1,0 +1,442 @@
+[
+  {
+    "token_id": "ERR.unknown",
+    "name": "错误原因无法判断",
+    "category": "error",
+    "stage": "primary_and_junior",
+    "description": "证据不足，不推断潜在原因",
+    "examples": [
+      "只有错误选项，无作答过程"
+    ],
+    "parent_id": null,
+    "keywords": [],
+    "source": {
+      "kind": "project_taxonomy",
+      "reference": null,
+      "url": null,
+      "official_item_verified": false
+    },
+    "curriculum_requirement": "not_assigned",
+    "version": "0.1"
+  },
+  {
+    "token_id": "ERR.spelling",
+    "name": "拼写错误",
+    "category": "error",
+    "stage": "primary_and_junior",
+    "description": "目标单词字母顺序或数量错误",
+    "examples": [
+      "beautifull → beautiful"
+    ],
+    "parent_id": null,
+    "keywords": [],
+    "source": {
+      "kind": "project_taxonomy",
+      "reference": null,
+      "url": null,
+      "official_item_verified": false
+    },
+    "curriculum_requirement": "not_assigned",
+    "version": "0.1"
+  },
+  {
+    "token_id": "ERR.meaning",
+    "name": "词义选择错误",
+    "category": "error",
+    "stage": "primary_and_junior",
+    "description": "词汇含义不符合题目语境",
+    "examples": [
+      "borrow → lend（在借出语境）"
+    ],
+    "parent_id": null,
+    "keywords": [],
+    "source": {
+      "kind": "project_taxonomy",
+      "reference": null,
+      "url": null,
+      "official_item_verified": false
+    },
+    "curriculum_requirement": "not_assigned",
+    "version": "0.1"
+  },
+  {
+    "token_id": "ERR.word_class",
+    "name": "词性选择错误",
+    "category": "error",
+    "stage": "primary_and_junior",
+    "description": "所选词性不符合句法位置",
+    "examples": [
+      "quick → quickly"
+    ],
+    "parent_id": null,
+    "keywords": [],
+    "source": {
+      "kind": "project_taxonomy",
+      "reference": null,
+      "url": null,
+      "official_item_verified": false
+    },
+    "curriculum_requirement": "not_assigned",
+    "version": "0.1"
+  },
+  {
+    "token_id": "ERR.verb_form",
+    "name": "动词形式错误",
+    "category": "error",
+    "stage": "primary_and_junior",
+    "description": "动词屈折或非谓语形式不符合结构",
+    "examples": [
+      "enjoy read → enjoy reading"
+    ],
+    "parent_id": null,
+    "keywords": [],
+    "source": {
+      "kind": "project_taxonomy",
+      "reference": null,
+      "url": null,
+      "official_item_verified": false
+    },
+    "curriculum_requirement": "not_assigned",
+    "version": "0.1"
+  },
+  {
+    "token_id": "ERR.tense",
+    "name": "时态选择错误",
+    "category": "error",
+    "stage": "primary_and_junior",
+    "description": "所用时态不符合时间语境",
+    "examples": [
+      "yesterday I go → yesterday I went"
+    ],
+    "parent_id": null,
+    "keywords": [],
+    "source": {
+      "kind": "project_taxonomy",
+      "reference": null,
+      "url": null,
+      "official_item_verified": false
+    },
+    "curriculum_requirement": "not_assigned",
+    "version": "0.1"
+  },
+  {
+    "token_id": "ERR.number",
+    "name": "单复数错误",
+    "category": "error",
+    "stage": "primary_and_junior",
+    "description": "名词数量形式不匹配",
+    "examples": [
+      "two book → two books"
+    ],
+    "parent_id": null,
+    "keywords": [],
+    "source": {
+      "kind": "project_taxonomy",
+      "reference": null,
+      "url": null,
+      "official_item_verified": false
+    },
+    "curriculum_requirement": "not_assigned",
+    "version": "0.1"
+  },
+  {
+    "token_id": "ERR.agreement",
+    "name": "主谓一致错误",
+    "category": "error",
+    "stage": "primary_and_junior",
+    "description": "主语与谓语形式不一致",
+    "examples": [
+      "she go → she goes"
+    ],
+    "parent_id": null,
+    "keywords": [],
+    "source": {
+      "kind": "project_taxonomy",
+      "reference": null,
+      "url": null,
+      "official_item_verified": false
+    },
+    "curriculum_requirement": "not_assigned",
+    "version": "0.1"
+  },
+  {
+    "token_id": "ERR.preposition",
+    "name": "介词错误",
+    "category": "error",
+    "stage": "primary_and_junior",
+    "description": "介词不符合语境或结构",
+    "examples": [
+      "in Monday → on Monday"
+    ],
+    "parent_id": null,
+    "keywords": [],
+    "source": {
+      "kind": "project_taxonomy",
+      "reference": null,
+      "url": null,
+      "official_item_verified": false
+    },
+    "curriculum_requirement": "not_assigned",
+    "version": "0.1"
+  },
+  {
+    "token_id": "ERR.article",
+    "name": "冠词错误",
+    "category": "error",
+    "stage": "primary_and_junior",
+    "description": "冠词缺失、冗余或选择不当",
+    "examples": [
+      "a apple → an apple"
+    ],
+    "parent_id": null,
+    "keywords": [],
+    "source": {
+      "kind": "project_taxonomy",
+      "reference": null,
+      "url": null,
+      "official_item_verified": false
+    },
+    "curriculum_requirement": "not_assigned",
+    "version": "0.1"
+  },
+  {
+    "token_id": "ERR.collocation",
+    "name": "搭配错误",
+    "category": "error",
+    "stage": "primary_and_junior",
+    "description": "词块组合不符合常用结构",
+    "examples": [
+      "interested at → interested in"
+    ],
+    "parent_id": null,
+    "keywords": [],
+    "source": {
+      "kind": "project_taxonomy",
+      "reference": null,
+      "url": null,
+      "official_item_verified": false
+    },
+    "curriculum_requirement": "not_assigned",
+    "version": "0.1"
+  },
+  {
+    "token_id": "ERR.word_order",
+    "name": "语序错误",
+    "category": "error",
+    "stage": "primary_and_junior",
+    "description": "成分排列不符合目标结构",
+    "examples": [
+      "where he is? → Where is he?"
+    ],
+    "parent_id": null,
+    "keywords": [],
+    "source": {
+      "kind": "project_taxonomy",
+      "reference": null,
+      "url": null,
+      "official_item_verified": false
+    },
+    "curriculum_requirement": "not_assigned",
+    "version": "0.1"
+  },
+  {
+    "token_id": "ERR.omission",
+    "name": "成分遗漏",
+    "category": "error",
+    "stage": "primary_and_junior",
+    "description": "缺少必要的句子成分",
+    "examples": [
+      "She happy → She is happy."
+    ],
+    "parent_id": null,
+    "keywords": [],
+    "source": {
+      "kind": "project_taxonomy",
+      "reference": null,
+      "url": null,
+      "official_item_verified": false
+    },
+    "curriculum_requirement": "not_assigned",
+    "version": "0.1"
+  },
+  {
+    "token_id": "ERR.addition",
+    "name": "成分冗余",
+    "category": "error",
+    "stage": "primary_and_junior",
+    "description": "出现不必要的成分",
+    "examples": [
+      "can to go → can go"
+    ],
+    "parent_id": null,
+    "keywords": [],
+    "source": {
+      "kind": "project_taxonomy",
+      "reference": null,
+      "url": null,
+      "official_item_verified": false
+    },
+    "curriculum_requirement": "not_assigned",
+    "version": "0.1"
+  },
+  {
+    "token_id": "ERR.capitalization",
+    "name": "大小写错误",
+    "category": "error",
+    "stage": "primary_and_junior",
+    "description": "不符合大小写规则",
+    "examples": [
+      "monday → Monday"
+    ],
+    "parent_id": null,
+    "keywords": [],
+    "source": {
+      "kind": "project_taxonomy",
+      "reference": null,
+      "url": null,
+      "official_item_verified": false
+    },
+    "curriculum_requirement": "not_assigned",
+    "version": "0.1"
+  },
+  {
+    "token_id": "ERR.punctuation",
+    "name": "标点错误",
+    "category": "error",
+    "stage": "primary_and_junior",
+    "description": "缺少或误用标点",
+    "examples": [
+      "Where are you. → Where are you?"
+    ],
+    "parent_id": null,
+    "keywords": [],
+    "source": {
+      "kind": "project_taxonomy",
+      "reference": null,
+      "url": null,
+      "official_item_verified": false
+    },
+    "curriculum_requirement": "not_assigned",
+    "version": "0.1"
+  },
+  {
+    "token_id": "ERR.locating",
+    "name": "信息定位错误",
+    "category": "error",
+    "stage": "primary_and_junior",
+    "description": "作答证据显示引用了错误的信息位置",
+    "examples": [
+      "题目问出发时间，答案引用到达时间"
+    ],
+    "parent_id": null,
+    "keywords": [],
+    "source": {
+      "kind": "project_taxonomy",
+      "reference": null,
+      "url": null,
+      "official_item_verified": false
+    },
+    "curriculum_requirement": "not_assigned",
+    "version": "0.1"
+  },
+  {
+    "token_id": "ERR.interpretation",
+    "name": "语义理解错误",
+    "category": "error",
+    "stage": "primary_and_junior",
+    "description": "作答证据显示对文本语义理解不符",
+    "examples": [
+      "将否定句理解为肯定句"
+    ],
+    "parent_id": null,
+    "keywords": [],
+    "source": {
+      "kind": "project_taxonomy",
+      "reference": null,
+      "url": null,
+      "official_item_verified": false
+    },
+    "curriculum_requirement": "not_assigned",
+    "version": "0.1"
+  },
+  {
+    "token_id": "ERR.inference",
+    "name": "推断错误",
+    "category": "error",
+    "stage": "primary_and_junior",
+    "description": "作答推论缺乏文本依据或与证据冲突",
+    "examples": [
+      "从一次迟到推断每天迟到"
+    ],
+    "parent_id": null,
+    "keywords": [],
+    "source": {
+      "kind": "project_taxonomy",
+      "reference": null,
+      "url": null,
+      "official_item_verified": false
+    },
+    "curriculum_requirement": "not_assigned",
+    "version": "0.1"
+  },
+  {
+    "token_id": "ERR.context",
+    "name": "语境表达错误",
+    "category": "error",
+    "stage": "primary_and_junior",
+    "description": "回答与明确的交际语境不匹配",
+    "examples": [
+      "感谢语境中回答无关内容"
+    ],
+    "parent_id": null,
+    "keywords": [],
+    "source": {
+      "kind": "project_taxonomy",
+      "reference": null,
+      "url": null,
+      "official_item_verified": false
+    },
+    "curriculum_requirement": "not_assigned",
+    "version": "0.1"
+  },
+  {
+    "token_id": "ERR.blank",
+    "name": "未作答",
+    "category": "error",
+    "stage": "primary_and_junior",
+    "description": "题目无有效学生作答",
+    "examples": [
+      "空白"
+    ],
+    "parent_id": null,
+    "keywords": [],
+    "source": {
+      "kind": "project_taxonomy",
+      "reference": null,
+      "url": null,
+      "official_item_verified": false
+    },
+    "curriculum_requirement": "not_assigned",
+    "version": "0.1"
+  },
+  {
+    "token_id": "ERR.task",
+    "name": "任务要求未满足",
+    "category": "error",
+    "stage": "primary_and_junior",
+    "description": "明确的写作或题目要求未完成",
+    "examples": [
+      "要求写三个要点但只写两个"
+    ],
+    "parent_id": null,
+    "keywords": [],
+    "source": {
+      "kind": "project_taxonomy",
+      "reference": null,
+      "url": null,
+      "official_item_verified": false
+    },
+    "curriculum_requirement": "not_assigned",
+    "version": "0.1"
+  }
+]

@@ -1,0 +1,3854 @@
+[
+  {
+    "id": "cne_p001",
+    "name": "英语字母表",
+    "description": "按顺序认读英语字母表中的 26 个字母。",
+    "grade": 3,
+    "kind": "knowledge",
+    "domain": "语音"
+  },
+  {
+    "id": "cne_p002",
+    "name": "字母的大写和小写",
+    "description": "能把同一个字母的大写和小写配成一对。",
+    "grade": 3,
+    "kind": "knowledge",
+    "domain": "语音"
+  },
+  {
+    "id": "cne_p004",
+    "name": "辅音字母 b 的开头音",
+    "description": "能把辅音字母 b 和单词开头的读音对上，例如 bag、bed、bus、box。",
+    "grade": 3,
+    "kind": "knowledge",
+    "domain": "语音"
+  },
+  {
+    "id": "cne_p005",
+    "name": "问候用语",
+    "description": "认读 hello、hi、goodbye 和 thanks。",
+    "grade": 3,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_p006",
+    "name": "be 动词 am",
+    "description": "用 am 和 I 搭配，介绍自己的名字或年龄。",
+    "grade": 3,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_p007",
+    "name": "问候、告别和致谢",
+    "description": "用 Hello、Goodbye 和 Thank you 完成问候、告别和致谢。",
+    "grade": 3,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_p008",
+    "name": "读懂自我介绍",
+    "description": "读一句自我介绍，找出名字。",
+    "grade": 3,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_p035",
+    "name": "家庭成员",
+    "description": "认读 father、mother、brother 和 sister。",
+    "grade": 3,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_p036",
+    "name": "Who is 询问是谁",
+    "description": "用 Who is he 或 Who is she 询问，并用 He is、She is 介绍家人。",
+    "grade": 3,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_p014",
+    "name": "This is 与 That is",
+    "description": "用 This is 指近处，用 That is 指远处。",
+    "grade": 3,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_p037",
+    "name": "介绍家人",
+    "description": "用 This is my 介绍家人。",
+    "grade": 3,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_p038",
+    "name": "读懂家人介绍",
+    "description": "读介绍家人的句子，找出是谁。",
+    "grade": 3,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_p017",
+    "name": "动物",
+    "description": "认读 cat、dog、bird 和 duck。",
+    "grade": 3,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_p018",
+    "name": "用 This is a 介绍动物",
+    "description": "用 This is a 加上动物名词介绍一只动物。",
+    "grade": 3,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_p040",
+    "name": "大小和高矮",
+    "description": "认读 big、small、tall 和 short。这里的 short 是矮的。",
+    "grade": 3,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_p041",
+    "name": "用形容词说大小高矮",
+    "description": "用 It is 加上 big、small、tall 或 short 描述动物。",
+    "grade": 3,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_p019",
+    "name": "读懂动物句子",
+    "description": "读介绍动物的句子，找出动物和颜色。",
+    "grade": 3,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_p042",
+    "name": "读懂动物园的句子",
+    "description": "读描述动物大小的句子，按文字判断。",
+    "grade": 3,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_p050",
+    "name": "水果",
+    "description": "认读 pear、apple、banana 和 orange。这里的 orange 是橙子。",
+    "grade": 3,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_p052",
+    "name": "可数名词复数",
+    "description": "能把 cat、box 这类名词变成常见的复数形式。",
+    "grade": 3,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_p021",
+    "name": "I like 表达喜好",
+    "description": "用 I like 和 I do not like 表达喜欢或不喜欢。",
+    "grade": 3,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_p051",
+    "name": "Do you like 一般疑问句",
+    "description": "用 Do you like 询问喜好，并用 Yes, I do. 或 No, I do not. 回答。",
+    "grade": 3,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_p053",
+    "name": "读懂水果喜好",
+    "description": "读 Do you like 的小对话，找出喜欢的水果。",
+    "grade": 3,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_p009",
+    "name": "颜色",
+    "description": "认读 red、yellow、green 和 blue。",
+    "grade": 3,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_p010",
+    "name": "It is 说明颜色",
+    "description": "用 It is 加上颜色词说明物品的颜色。",
+    "grade": 3,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_p011",
+    "name": "询问颜色",
+    "description": "用 What colour is it? 询问颜色，并用 It is 回答。",
+    "grade": 3,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_p012",
+    "name": "看图认颜色",
+    "description": "根据写明的颜色选出与文字一致的一项。图的颜色以文字为准。",
+    "grade": 3,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_p003",
+    "name": "元音字母",
+    "description": "能指出元音字母 a、e、i、o、u。",
+    "grade": 3,
+    "kind": "knowledge",
+    "domain": "语音"
+  },
+  {
+    "id": "cne_p024",
+    "name": "1 到 10",
+    "description": "认读 one、two、three 和 ten。",
+    "grade": 3,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_p026",
+    "name": "How many 问数量",
+    "description": "用 1 到 10 和 How many 询问数量。",
+    "grade": 3,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_p027",
+    "name": "询问年龄",
+    "description": "用 How old are you? 询问年龄，并用 I am 回答。",
+    "grade": 3,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_p028",
+    "name": "读懂数量",
+    "description": "从句子里找出物品的数量。",
+    "grade": 3,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_p029",
+    "name": "短元音 a",
+    "description": "能认出重读闭音节里的短元音 a，例如 cat、bag、map、hat。",
+    "grade": 3,
+    "kind": "knowledge",
+    "domain": "语音"
+  },
+  {
+    "id": "cne_p057",
+    "name": "a-e 的读音",
+    "description": "能认出 a-e 的读音，例如 cake、name、face、make。",
+    "grade": 3,
+    "kind": "knowledge",
+    "domain": "语音"
+  },
+  {
+    "id": "cne_p030",
+    "name": "国家和来自哪里",
+    "description": "认读 China、Canada、UK 和 USA。",
+    "grade": 3,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_p031",
+    "name": "I am from 说明来自哪里",
+    "description": "用 am 或 is 加上 from 说明自己或他人来自哪里。",
+    "grade": 3,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_p032",
+    "name": "询问来自哪里",
+    "description": "用 Where are you from? 询问，并用 I am from 回答。",
+    "grade": 3,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_p033",
+    "name": "读懂来自哪里",
+    "description": "读自我介绍，找出来自哪个国家。",
+    "grade": 3,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_p039",
+    "name": "短元音 i",
+    "description": "能认出短元音 i，例如 big、pig、sit、fish。",
+    "grade": 3,
+    "kind": "knowledge",
+    "domain": "语音"
+  },
+  {
+    "id": "cne_p062",
+    "name": "i-e 的读音",
+    "description": "能认出 i-e 的读音，例如 like、kite、five、bike。",
+    "grade": 3,
+    "kind": "knowledge",
+    "domain": "语音"
+  },
+  {
+    "id": "cne_p013",
+    "name": "身体部位",
+    "description": "认读 face、eye、nose 和 mouth。",
+    "grade": 3,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_p015",
+    "name": "介绍身体部位",
+    "description": "用 This is my 介绍自己的五官。",
+    "grade": 3,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_p016",
+    "name": "读懂五官介绍",
+    "description": "读介绍五官的句子，找出说到的部位。",
+    "grade": 3,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_p043",
+    "name": "短元音 o",
+    "description": "能认出短元音 o，例如 dog、box、hot、not。",
+    "grade": 3,
+    "kind": "knowledge",
+    "domain": "语音"
+  },
+  {
+    "id": "cne_p066",
+    "name": "o-e 的读音",
+    "description": "能认出 o-e 的读音，例如 nose、note、home、rose。",
+    "grade": 3,
+    "kind": "knowledge",
+    "domain": "语音"
+  },
+  {
+    "id": "cne_p058",
+    "name": "教室物品",
+    "description": "认读 classroom、window、door 和 blackboard。",
+    "grade": 3,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_p063",
+    "name": "书包里的文具",
+    "description": "认读 schoolbag、pencil、ruler 和 eraser。",
+    "grade": 3,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_p059",
+    "name": "Let's 建议句",
+    "description": "能读懂并用 Let's 提出一起做某事的建议。",
+    "grade": 3,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_p060",
+    "name": "教室里的建议",
+    "description": "在教室里用 Let's 提出开灯、关门、擦黑板等建议。",
+    "grade": 3,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_p064",
+    "name": "谈论书包里有什么",
+    "description": "用 I have 和 What is in your schoolbag? 谈论文具。",
+    "grade": 3,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_p061",
+    "name": "读懂教室短文",
+    "description": "读教室里的短通知，找出要做的事。",
+    "grade": 3,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_p065",
+    "name": "读懂书包里的物品",
+    "description": "读书包物品的句子，找出文具和颜色。",
+    "grade": 3,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_p048",
+    "name": "短元音 u",
+    "description": "能认出短元音 u，例如 fun、run、cup、sun。",
+    "grade": 3,
+    "kind": "knowledge",
+    "domain": "语音"
+  },
+  {
+    "id": "cne_p071",
+    "name": "u-e 的读音",
+    "description": "能认出 u-e 的读音，例如 use、cute、tube、huge。",
+    "grade": 3,
+    "kind": "knowledge",
+    "domain": "语音"
+  },
+  {
+    "id": "cne_p020",
+    "name": "食物",
+    "description": "认读 bread、egg、rice 和 milk。",
+    "grade": 3,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_p022",
+    "name": "表达想吃什么",
+    "description": "用 I like 和 Have some 谈论食物。",
+    "grade": 3,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_p023",
+    "name": "读懂喜好短文",
+    "description": "读人物自己说的喜好，找出喜欢的食物。",
+    "grade": 3,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_p077",
+    "name": "晚餐食物",
+    "description": "认读 beef、chicken、noodles 和 soup。",
+    "grade": 3,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_p078",
+    "name": "Would you like 用餐",
+    "description": "用餐时用 Would you like some 邀请，并用 Yes, please. 回答。",
+    "grade": 3,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_p079",
+    "name": "读懂晚餐对话",
+    "description": "读晚餐对话，找出想吃的食物。",
+    "grade": 3,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_p034",
+    "name": "短元音 e",
+    "description": "能认出短元音 e，例如 ten、pen、red、leg。",
+    "grade": 3,
+    "kind": "knowledge",
+    "domain": "语音"
+  },
+  {
+    "id": "cne_p076",
+    "name": "长元音 e",
+    "description": "能认出 he、she、me、we 里的长元音 e。",
+    "grade": 3,
+    "kind": "knowledge",
+    "domain": "语音"
+  },
+  {
+    "id": "cne_p025",
+    "name": "玩具和礼物",
+    "description": "认读 ball、doll、kite 和 boat。",
+    "grade": 3,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_p044",
+    "name": "房间里的物品",
+    "description": "认读 desk、chair、bag 和 book。",
+    "grade": 3,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_p045",
+    "name": "in、on、under",
+    "description": "用 in、on、under 说明物品在里面、上面或下面。",
+    "grade": 3,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_p046",
+    "name": "询问位置",
+    "description": "用 Where is 询问物品在哪里。",
+    "grade": 3,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_p047",
+    "name": "读懂位置",
+    "description": "读位置句子，找出物品在哪里。",
+    "grade": 3,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_p049",
+    "name": "五个短元音复习",
+    "description": "能区分 cat 一类的短元音和 cake 一类的长元音。",
+    "grade": 3,
+    "kind": "knowledge",
+    "domain": "语音"
+  },
+  {
+    "id": "cne_p054",
+    "name": "11 到 20",
+    "description": "认读 eleven、twelve、thirteen 和 twenty。",
+    "grade": 3,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_p055",
+    "name": "How many 与 11 到 20",
+    "description": "用 How many 和 11 到 20 的数词说出看到的数量。",
+    "grade": 3,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_p056",
+    "name": "读懂 11 到 20 的数量",
+    "description": "从句子里读出 11 到 20 的数量。",
+    "grade": 3,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_p080",
+    "name": "职业",
+    "description": "认读 doctor、nurse、driver 和 farmer。",
+    "grade": 4,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_p081",
+    "name": "询问职业与 his、her",
+    "description": "用 What is his job? 询问职业，并用 his、her 说明是谁的家人。",
+    "grade": 4,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_p082",
+    "name": "介绍家人的职业",
+    "description": "用 My father is a 介绍家人的职业。",
+    "grade": 4,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_p083",
+    "name": "读懂家人职业",
+    "description": "读介绍家人职业的短文，找出谁做什么工作。",
+    "grade": 4,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_p067",
+    "name": "描述朋友",
+    "description": "认读 friend、strong、quiet 和 friendly。",
+    "grade": 4,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_p068",
+    "name": "He has 与 I have",
+    "description": "用 I have 说自己有什么，用 He has 或 She has 说他人有什么。",
+    "grade": 4,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_p069",
+    "name": "介绍朋友",
+    "description": "用 He is 和 He has 介绍朋友长什么样。",
+    "grade": 4,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_p070",
+    "name": "读懂朋友介绍",
+    "description": "读介绍朋友的短文，找出名字和特点。",
+    "grade": 4,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_p072",
+    "name": "家里的房间",
+    "description": "认读 bedroom、kitchen、bathroom 和 study。",
+    "grade": 4,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_p073",
+    "name": "is 和 are 说明人在哪里",
+    "description": "用 is 或 are 加上 in 说明一个人或几个人在哪个房间。",
+    "grade": 4,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_p074",
+    "name": "询问家人在哪个房间",
+    "description": "用 Where is 询问家人在家的哪个房间。",
+    "grade": 4,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_p075",
+    "name": "读懂家里的位置",
+    "description": "读短文，找出人在哪个房间。",
+    "grade": 4,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_p084",
+    "name": "学校场所",
+    "description": "认读 school、playground、library 和 computer。",
+    "grade": 4,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_p085",
+    "name": "楼层与 first、second",
+    "description": "用 on the first floor 和 on the second floor 说明场所在第几层。",
+    "grade": 4,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_p086",
+    "name": "问路：学校里的场所",
+    "description": "用 Where is 询问学校里的操场、图书馆在哪里。",
+    "grade": 4,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_p087",
+    "name": "读懂学校平面说明",
+    "description": "读学校场所的说明，找出地点和楼层。",
+    "grade": 4,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_p092",
+    "name": "天气",
+    "description": "认读 warm、cold、cool 和 hot。",
+    "grade": 4,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_p093",
+    "name": "It is 描述天气",
+    "description": "用 What is the weather like? 询问天气，并用 It is 加上天气词回答。",
+    "grade": 4,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_p094",
+    "name": "谈论天气并给建议",
+    "description": "根据天气说出可以做的事，例如 It is warm. We can fly a kite.",
+    "grade": 4,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_p095",
+    "name": "读懂天气预报",
+    "description": "读一则写明城市和天气的短文，按文字判断。",
+    "grade": 4,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_p100",
+    "name": "衣服",
+    "description": "认读 shirt、dress、skirt 和 pants。pants 表示裤子，用复数。",
+    "grade": 4,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_p101",
+    "name": "Whose 与名词所有格",
+    "description": "用 Whose 和名词所有格 's 询问、说明衣服是谁的。",
+    "grade": 4,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_p102",
+    "name": "谈论穿着",
+    "description": "用 Whose 和 I like 谈论衣服。",
+    "grade": 4,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_p103",
+    "name": "读懂衣服是谁的",
+    "description": "读衣服的句子，找出主人。",
+    "grade": 4,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_p151",
+    "name": "规则用词",
+    "description": "认读 quietly、talk、keep 和 desk。",
+    "grade": 4,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_p152",
+    "name": "祈使句",
+    "description": "用动词原形开头的祈使句提出要求，并用 Do not 表示禁止。",
+    "grade": 4,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_p153",
+    "name": "说规则",
+    "description": "用祈使句说出图书馆或教室里的规则。",
+    "grade": 4,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_p154",
+    "name": "读懂规则",
+    "description": "读规则短文，找出可以做和不可以做的事。",
+    "grade": 4,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_p199",
+    "name": "家规：have to 与 can't",
+    "description": "用 I have to... 和 I can't... 说家里的规矩。",
+    "grade": 4,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_p088",
+    "name": "一天中的活动",
+    "description": "认读 breakfast、lunch、dinner 和 music。",
+    "grade": 4,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_p089",
+    "name": "What time is it",
+    "description": "用 What time is it? 询问时刻，并用 It is 6 o'clock. 回答。",
+    "grade": 4,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_p090",
+    "name": "说时刻和该做的事",
+    "description": "用 It is time for 说出该吃饭或上课了。",
+    "grade": 4,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_p091",
+    "name": "读懂作息时刻",
+    "description": "从短文里读出几点做什么。",
+    "grade": 4,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_p104",
+    "name": "商店物品",
+    "description": "认读 glove、scarf、umbrella 和 sunglasses。",
+    "grade": 4,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_p105",
+    "name": "How much 询问价格",
+    "description": "用 How much is 或 How much are 询问价格。",
+    "grade": 4,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_p106",
+    "name": "在商店购物",
+    "description": "用 Can I help you? 和 How much 完成简单购物对话。",
+    "grade": 4,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_p107",
+    "name": "读懂价签",
+    "description": "读商店里的价格句子，找出物品和价钱。",
+    "grade": 4,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_p096",
+    "name": "农场",
+    "description": "认读 tomato、potato、horse 和 cow。",
+    "grade": 4,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_p097",
+    "name": "These are 与 Those are",
+    "description": "用 These are 指近处的多个事物，用 Those are 指远处的多个事物。",
+    "grade": 4,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_p098",
+    "name": "在农场谈论动物和蔬菜",
+    "description": "用 Are these 询问近处的这些是不是某种蔬菜或动物。",
+    "grade": 4,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_p099",
+    "name": "读懂农场短文",
+    "description": "读农场短文，按文字找出动物或蔬菜的数量。",
+    "grade": 4,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_p200",
+    "name": "从农场到餐桌的食物",
+    "description": "认读 rice、wheat、milk、egg、bread 等食物及来源。",
+    "grade": 4,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_p108",
+    "name": "开头辅音连缀 bl、cl、fl",
+    "description": "能分辨 black、class、floor、blue 开头的辅音连缀。",
+    "grade": 5,
+    "kind": "knowledge",
+    "domain": "语音"
+  },
+  {
+    "id": "cne_p198",
+    "name": "ai 和 ay 的读音",
+    "description": "拼读含 ai、ay 的单词，如 rain、day、play。",
+    "grade": 5,
+    "kind": "knowledge",
+    "domain": "语音"
+  },
+  {
+    "id": "cne_p109",
+    "name": "性格和外貌",
+    "description": "认读 old、young、kind 和 strict。",
+    "grade": 5,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_p110",
+    "name": "What is he like",
+    "description": "用 What is he like? 询问人的性格，而不是询问他喜欢什么。",
+    "grade": 5,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_p111",
+    "name": "描述老师",
+    "description": "用 He is 或 She is 描述老师的性格。",
+    "grade": 5,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_p112",
+    "name": "读懂老师介绍",
+    "description": "读介绍老师的短文，找出性格。",
+    "grade": 5,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_p175",
+    "name": "感受",
+    "description": "认读 angry、afraid、sad 和 happy。",
+    "grade": 5,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_p177",
+    "name": "询问感受并建议",
+    "description": "用 How do you feel? 询问感受，并用 should 给出建议。",
+    "grade": 5,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_p121",
+    "name": "能力动词",
+    "description": "认读 sing、dance、draw 和 swim。",
+    "grade": 5,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_p122",
+    "name": "can 表示能力",
+    "description": "用 can 加动词原形表示会做某事。",
+    "grade": 5,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_p123",
+    "name": "谈论会做的事",
+    "description": "用 What can you do? 询问对方会做什么。",
+    "grade": 5,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_p124",
+    "name": "读懂能力短文",
+    "description": "读短文，找出谁会做什么。",
+    "grade": 5,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_p167",
+    "name": "爱好",
+    "description": "认读 hobby、hiking、puzzle 和 dancing。",
+    "grade": 5,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_p168",
+    "name": "does 与第三人称单数",
+    "description": "用 does 提问，并在第三人称单数陈述句里给动词加 s 或 es。",
+    "grade": 5,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_p169",
+    "name": "谈论笔友和爱好",
+    "description": "用 I have a pen pal 和 He likes 介绍笔友。",
+    "grade": 5,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_p170",
+    "name": "读懂笔友介绍",
+    "description": "读笔友短文，找出住在哪里、爱好是什么。",
+    "grade": 5,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_p171",
+    "name": "更多职业",
+    "description": "认读 factory、worker、postman 和 businessman。",
+    "grade": 5,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_p172",
+    "name": "What does he do",
+    "description": "用 What does he do? 询问职业，并用 works 描述在哪里工作。",
+    "grade": 5,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_p173",
+    "name": "介绍职业和工作地点",
+    "description": "用 He is a 和 He works 介绍家人的工作。",
+    "grade": 5,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_p174",
+    "name": "读懂职业短文",
+    "description": "读职业短文，找出谁做什么、在哪里工作。",
+    "grade": 5,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_p113",
+    "name": "星期",
+    "description": "认读 Monday、Tuesday、Wednesday 和 Friday。",
+    "grade": 5,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_p114",
+    "name": "have 与 on Mondays",
+    "description": "用 I have 加课程，并用 on Mondays 表示在星期一。",
+    "grade": 5,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_p115",
+    "name": "周末活动",
+    "description": "认读 wash、watch、read 和 play。",
+    "grade": 5,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_p116",
+    "name": "用 often 谈论日常",
+    "description": "用 often 和 on the weekend 谈论经常做的事。",
+    "grade": 5,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_p117",
+    "name": "读懂一周课程",
+    "description": "读课程句子，找出哪一天有什么课。",
+    "grade": 5,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_p118",
+    "name": "餐食",
+    "description": "认读 tea、sandwich、salad 和 hamburger。",
+    "grade": 5,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_p119",
+    "name": "What would you like to eat",
+    "description": "用 What would you like to eat? 点餐。",
+    "grade": 5,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_p120",
+    "name": "读懂点餐",
+    "description": "读点餐短文，找出每个人想吃什么。",
+    "grade": 5,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_p125",
+    "name": "房间里的东西",
+    "description": "认读 bed、photo、plant 和 clock。",
+    "grade": 5,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_p126",
+    "name": "There is 与 There are",
+    "description": "用 There is 接单数，用 There are 接复数，表示某处有什么。",
+    "grade": 5,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_p127",
+    "name": "描述自己的房间",
+    "description": "用 There is 和 There are 描述房间里有什么。",
+    "grade": 5,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_p128",
+    "name": "读懂房间短文",
+    "description": "读房间短文，找出有什么。",
+    "grade": 5,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_p129",
+    "name": "自然公园",
+    "description": "认读 river、lake、mountain 和 forest。",
+    "grade": 5,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_p130",
+    "name": "Is there 与 Are there",
+    "description": "把 There is 和 There are 改成疑问句，询问某处有没有。",
+    "grade": 5,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_p131",
+    "name": "谈论公园里有什么",
+    "description": "用 Is there 和 Are there 谈论自然公园。",
+    "grade": 5,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_p132",
+    "name": "读懂自然公园",
+    "description": "读公园短文，按文字判断有什么。",
+    "grade": 5,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_p133",
+    "name": "一天的活动",
+    "description": "认读 get up、go to school、eat dinner 和 go to bed 这四件日常的事。",
+    "grade": 5,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_p134",
+    "name": "When do you 询问时间",
+    "description": "用 When do you 询问做某事的时间，并用 at 6 o'clock 回答。",
+    "grade": 5,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_p135",
+    "name": "谈论作息",
+    "description": "用 I ... at ... 说出自己的作息。",
+    "grade": 5,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_p136",
+    "name": "读懂一天的作息",
+    "description": "读作息短文，找出几点做什么。",
+    "grade": 5,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_p137",
+    "name": "季节",
+    "description": "认读 spring、summer、autumn 和 winter。秋天用 autumn。",
+    "grade": 5,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_p138",
+    "name": "谈论最喜欢的季节",
+    "description": "用 Which season do you like best? 谈论季节。",
+    "grade": 5,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_p139",
+    "name": "读懂季节短文",
+    "description": "读季节短文，找出喜欢的季节和原因。",
+    "grade": 5,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_p140",
+    "name": "月份",
+    "description": "认读 March、May、October 和 December，并知道一年有 12 个月。",
+    "grade": 5,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_p141",
+    "name": "in 加月份",
+    "description": "用 in March 表示在某个月，而不是 on March。",
+    "grade": 5,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_p142",
+    "name": "谈论节日在几月",
+    "description": "用 is in 说出节日所在的月份。",
+    "grade": 5,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_p143",
+    "name": "读懂校历",
+    "description": "读校历短文，找出活动在哪个月。",
+    "grade": 5,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_p144",
+    "name": "序数词",
+    "description": "能认出 first、second、third 等序数词，并知道它们和基数词不同。",
+    "grade": 5,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_p145",
+    "name": "说出日期",
+    "description": "用 on April 1st 这样的说法说出日期。",
+    "grade": 5,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_p146",
+    "name": "读懂日期通知",
+    "description": "读通知，找出活动的日期。",
+    "grade": 5,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_p147",
+    "name": "名词性物主代词",
+    "description": "用 mine、yours、his、hers 说明物品是谁的，不再重复名词。",
+    "grade": 5,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_p148",
+    "name": "现在进行时",
+    "description": "用 am、is、are 加动词的 -ing 形式说明正在做的事。",
+    "grade": 5,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_p149",
+    "name": "Whose 与正在做的事",
+    "description": "用 Whose dog is it? 和 It is mine. 说明正在提到的东西是谁的。",
+    "grade": 5,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_p150",
+    "name": "读懂正在做的事",
+    "description": "读现在进行时的短文，找出谁正在做什么。",
+    "grade": 5,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_p155",
+    "name": "城市场所",
+    "description": "认读 hospital、cinema、bookstore 和 post office。",
+    "grade": 6,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_p156",
+    "name": "左转、右转和直行",
+    "description": "用 Turn left、Turn right 和 Go straight 指路。",
+    "grade": 6,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_p157",
+    "name": "问路和指路",
+    "description": "用 How can I get to 问路，并用 next to 说明在旁边。",
+    "grade": 6,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_p158",
+    "name": "读懂指路",
+    "description": "读指路短文，找出怎么走。",
+    "grade": 6,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_p185",
+    "name": "规则动词过去式",
+    "description": "能把 clean、watch、stay 变成过去式 cleaned、watched、stayed。",
+    "grade": 6,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_p189",
+    "name": "不规则动词过去式",
+    "description": "能认出 go、see、eat 的过去式 went、saw、ate。",
+    "grade": 6,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_p186",
+    "name": "Did 提问",
+    "description": "用 Did 加动词原形询问过去的事。",
+    "grade": 6,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_p190",
+    "name": "谈论去过哪里",
+    "description": "用 Where did you go? 询问过去去了哪里。",
+    "grade": 6,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_p191",
+    "name": "读懂旅行日记",
+    "description": "读旅行日记，找出去了哪里、看见了什么。",
+    "grade": 6,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_p163",
+    "name": "周末计划",
+    "description": "认读 film、trip、supermarket 和 dictionary。",
+    "grade": 6,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_p164",
+    "name": "be going to 一般将来时",
+    "description": "用 am、is、are going to 表达打算或将要做的事。",
+    "grade": 6,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_p165",
+    "name": "谈论计划",
+    "description": "用 be going to 说出周末计划。",
+    "grade": 6,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_p166",
+    "name": "读懂周末计划",
+    "description": "读计划短文，找出谁打算做什么。",
+    "grade": 6,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_p176",
+    "name": "should 提建议",
+    "description": "用 should 加动词原形提出建议。",
+    "grade": 6,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_p178",
+    "name": "读懂感受和建议",
+    "description": "读短文，找出人物的感受和建议。",
+    "grade": 6,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_p201",
+    "name": "金钱与花销词汇",
+    "description": "认读 money、save、spend、cost、pocket money。",
+    "grade": 6,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_p202",
+    "name": "用 hundred 和 thousand 说价格",
+    "description": "用 hundred、thousand 说三位数和四位数的钱数。",
+    "grade": 6,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_p203",
+    "name": "读懂零花钱计划",
+    "description": "读零花钱计划，找出花多少、存多少。",
+    "grade": 6,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_p204",
+    "name": "太空词汇",
+    "description": "认读 space、earth、moon、star、planet、rocket。",
+    "grade": 6,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_p205",
+    "name": "用 will 说未来的太空生活",
+    "description": "用 will 加动词原形说将来会发生的事。",
+    "grade": 6,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_p206",
+    "name": "读懂太空短文",
+    "description": "读介绍中国航天的短文，找出时间、人物和事件。",
+    "grade": 6,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_p159",
+    "name": "交通工具",
+    "description": "认读 bus、plane、ship 和 train。",
+    "grade": 6,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_p160",
+    "name": "must 与交通规则",
+    "description": "用 must 和 Do not 说明交通规则。",
+    "grade": 6,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_p161",
+    "name": "说明出行方式",
+    "description": "用 I come to school by 说明怎么来学校。",
+    "grade": 6,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_p162",
+    "name": "读懂交通规则",
+    "description": "读交通短文，按文字找出规则。",
+    "grade": 6,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_p207",
+    "name": "能源与节约词汇",
+    "description": "认读 energy、power、save、turn off、solar、wind。",
+    "grade": 6,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_p208",
+    "name": "读懂节能倡议",
+    "description": "读节能倡议，找出建议的做法。",
+    "grade": 6,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_p179",
+    "name": "陈述句和疑问句的语调",
+    "description": "一般疑问句通常用升调，陈述句、祈使句和特殊疑问句通常用降调。",
+    "grade": 6,
+    "kind": "knowledge",
+    "domain": "语音"
+  },
+  {
+    "id": "cne_p180",
+    "name": "身高和体重",
+    "description": "认读 metre、kilogram、size 和 heavy。",
+    "grade": 6,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_p181",
+    "name": "形容词比较级",
+    "description": "能写出 tall、long、heavy 的比较级 taller、longer、heavier。",
+    "grade": 6,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_p182",
+    "name": "用 than 比较",
+    "description": "用比较级加 than 对两者进行比较。",
+    "grade": 6,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_p183",
+    "name": "询问身高",
+    "description": "用 How tall are you? 和 How heavy are you? 询问身高、体重。",
+    "grade": 6,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_p184",
+    "name": "读懂比较短文",
+    "description": "读比较短文，按数字判断谁更高或更重。",
+    "grade": 6,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_p187",
+    "name": "谈论上周末",
+    "description": "用 What did you do last weekend? 谈论已经发生的周末。",
+    "grade": 6,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_p188",
+    "name": "读懂上周末日记",
+    "description": "读过去时日记，找出做了什么。",
+    "grade": 6,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_p192",
+    "name": "过去和现在",
+    "description": "认读 ago、different、active 和 Internet。",
+    "grade": 6,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_p193",
+    "name": "was 与 were",
+    "description": "用 was 和 were 表示过去的状态，用 There was 表示过去有。",
+    "grade": 6,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_p194",
+    "name": "比较过去和现在",
+    "description": "用 Before, I was ... Now, I am ... 比较过去和现在。",
+    "grade": 6,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_p195",
+    "name": "读懂今昔对比",
+    "description": "读今昔短文，分清过去和现在。",
+    "grade": 6,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_p196",
+    "name": "易混词 there、its、too",
+    "description": "在句子里区分 there 与 their、its 与 it's、too 与 two。挂在本册是便于复习，册次待核。",
+    "grade": 6,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_p197",
+    "name": "读懂一封短信",
+    "description": "读一封写明时间、地点和事件的短信，抓住这三项。",
+    "grade": 6,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_j001",
+    "name": "单词重音",
+    "description": "能判断常见单词的重音在第几个音节。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "语音"
+  },
+  {
+    "id": "cne_j002",
+    "name": "句末升降调",
+    "description": "能区分陈述句、特殊疑问句的降调和一般疑问句的升调。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "语音"
+  },
+  {
+    "id": "cne_j003",
+    "name": "姓名与称呼",
+    "description": "认读 name、friend、girl 和 boy。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_j005",
+    "name": "问候与自我介绍",
+    "description": "能问候别人，并说出自己的名字。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_j013",
+    "name": "学习用品",
+    "description": "认读 pencil、eraser、dictionary 和 ruler。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_j016",
+    "name": "认领失物",
+    "description": "能询问物品是谁的，并回答是或不是。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_j017",
+    "name": "读失物招领",
+    "description": "读一则失物招领，找出物品和联系人。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_j018",
+    "name": "房间与家具",
+    "description": "认读 room、bed、table 和 chair。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_j020",
+    "name": "询问位置",
+    "description": "能询问东西在哪里，并说明位置。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_j021",
+    "name": "读房间描述",
+    "description": "读一段房间描述，找出物品位置。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_j008",
+    "name": "This is 与 These are",
+    "description": "能用 This is 介绍单数，用 These are 介绍复数。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_j009",
+    "name": "名词复数",
+    "description": "能把常见可数名词变成复数。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_j010",
+    "name": "词尾 s 的读音",
+    "description": "能分辨词尾 -s、-es 读 /s/、/z/ 还是 /ɪz/。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "语音"
+  },
+  {
+    "id": "cne_j004",
+    "name": "be 动词 am、is、are",
+    "description": "能按主语选用 am、is 或 are。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_j014",
+    "name": "形容词性物主代词",
+    "description": "能选用 my、your、his、her 修饰名词。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_j015",
+    "name": "be 动词一般疑问句",
+    "description": "能把含 be 动词的句子改成一般疑问句并作简答。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_j006",
+    "name": "读自我介绍",
+    "description": "读一段自我介绍，找出姓名和身份。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_j007",
+    "name": "家庭成员",
+    "description": "认读 family、parent、sister 和 brother。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_j024",
+    "name": "do 与 does",
+    "description": "能用 do 或 does 构成一般现在时的疑问句和否定句。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_j246",
+    "name": "名词所有格 's",
+    "description": "用 's 表示某人的，如 Tom's mother、my parents' room。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_j011",
+    "name": "介绍家人",
+    "description": "能向别人介绍自己的家人。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_j012",
+    "name": "读家庭介绍",
+    "description": "读一段家庭介绍，找出人物关系。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_j079",
+    "name": "外貌",
+    "description": "认读 height、heavy、glasses 和 handsome。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_j080",
+    "name": "描述外貌",
+    "description": "能用 be、have 和 wear 描述外貌。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_j081",
+    "name": "询问长什么样",
+    "description": "能询问和描述一个人的外貌。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_j082",
+    "name": "读人物外貌",
+    "description": "读一段外貌描述，找出人物特征。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_j075",
+    "name": "场所",
+    "description": "认读 hospital、bank、hotel 和 street。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_j076",
+    "name": "There be 句型",
+    "description": "能用 There is 和 There are 描述某处有什么。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_j019",
+    "name": "方位介词",
+    "description": "能用 in、on、under 表示物品的位置。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_j077",
+    "name": "问路与指路",
+    "description": "能问路，并用 across from、next to 指路。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_j078",
+    "name": "读路线说明",
+    "description": "读一段路线说明，找出场所的位置。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_j098",
+    "name": "辅音与元音连读",
+    "description": "能判断辅音结尾的词和元音开头的词能否连读。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "语音"
+  },
+  {
+    "id": "cne_j040",
+    "name": "学科词汇",
+    "description": "认读 subject、science、history 和 geography。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_j029",
+    "name": "like 的句型",
+    "description": "能用 like 的肯定句、否定句和疑问句谈论喜好。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_j041",
+    "name": "because 说明原因",
+    "description": "能用 because 回答 why，说明原因。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_j042",
+    "name": "谈论最喜欢的学科",
+    "description": "能说出最喜欢的学科并说明原因。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_j043",
+    "name": "读课程介绍",
+    "description": "读一段课程介绍，找出喜欢的学科和原因。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_j107",
+    "name": "不完全爆破",
+    "description": "能识别两个爆破音相邻时，前一个音不完全爆破。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "语音"
+  },
+  {
+    "id": "cne_j044",
+    "name": "才艺与俱乐部",
+    "description": "认读 guitar、chess、club 和 dance。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_j045",
+    "name": "情态动词 can",
+    "description": "能用 can 和 can't 谈论能力。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_j046",
+    "name": "谈论才能与俱乐部",
+    "description": "能询问才能，并说明想加入哪个俱乐部。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_j047",
+    "name": "读俱乐部广告",
+    "description": "读一则俱乐部广告，找出需要的才能。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_j022",
+    "name": "球类运动",
+    "description": "认读 basketball、soccer、tennis 和 volleyball。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_j023",
+    "name": "have 与 has",
+    "description": "能按主语选用 have 或 has。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_j025",
+    "name": "谈论运动",
+    "description": "能询问别人有没有球，并谈论运动。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_j026",
+    "name": "读运动短文",
+    "description": "读一段运动短文，判断谁有什么球。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_j048",
+    "name": "日常作息",
+    "description": "认读 shower、exercise、quarter 和 homework。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_j049",
+    "name": "时刻表达",
+    "description": "能用 past、to 和数字读出时刻。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_j051",
+    "name": "谈论作息时间",
+    "description": "能询问和说明每天几点做什么。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_j052",
+    "name": "读一天的安排",
+    "description": "读一段作息短文，找出时间。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_j053",
+    "name": "交通方式",
+    "description": "认读 train、subway、bike 和 bus。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_j054",
+    "name": "How 问交通",
+    "description": "能用 how、how long 和 how far 询问出行方式、时间和距离。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_j055",
+    "name": "谈论怎么上学",
+    "description": "能说明自己怎么上学、花多长时间。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_j056",
+    "name": "读上学方式",
+    "description": "读一段出行短文，找出方式和时间。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_j036",
+    "name": "月份与序数词",
+    "description": "认读 January、February、March 和 April。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_j037",
+    "name": "When 问日期",
+    "description": "能用 When 询问日期，并用月份加序数词回答。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_j038",
+    "name": "谈论生日",
+    "description": "能询问和说明生日、年龄。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_j039",
+    "name": "读活动安排",
+    "description": "读一则活动安排，找出日期和活动。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_j032",
+    "name": "衣物与颜色",
+    "description": "认读 sock、shirt、skirt 和 sweater。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_j033",
+    "name": "How much 问价格",
+    "description": "能用 How much 询问价格，并用美元表达价钱。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_j034",
+    "name": "购物用语",
+    "description": "能询问价格、颜色，并决定买或不买。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_j035",
+    "name": "读购物对话",
+    "description": "读一段购物对话，找出价格和决定。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_j062",
+    "name": "动物",
+    "description": "认读 tiger、elephant、panda 和 koala。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_j063",
+    "name": "Why 与 because",
+    "description": "能用 Why 提问，并用 because 回答。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_j064",
+    "name": "描述性形容词",
+    "description": "能用形容词描述动物，并注意 be 动词。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_j065",
+    "name": "谈论动物",
+    "description": "能询问来自哪里、喜欢什么动物并说明原因。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_j066",
+    "name": "读动物介绍",
+    "description": "读一段动物介绍，找出产地和特点。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_j057",
+    "name": "校规词汇",
+    "description": "认读 rule、hallway、fight 和 uniform。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_j058",
+    "name": "祈使句",
+    "description": "能用肯定和否定祈使句表达命令。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_j059",
+    "name": "must 与 have to",
+    "description": "能用 must 和 have to 表示必须，用 can't 表示不准。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_j060",
+    "name": "说明规则",
+    "description": "能说出学校里必须做和不能做的事。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_j061",
+    "name": "读校规",
+    "description": "读几条校规，判断能做和不能做的事。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_j103",
+    "name": "运动习惯",
+    "description": "认读 exercise、hardly、twice 和 Internet。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_j247",
+    "name": "名词性物主代词",
+    "description": "用 mine、yours、his、hers、ours、theirs 代替「形容词性物主代词+名词」。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_j050",
+    "name": "频度副词",
+    "description": "能按频率选用 always、usually、sometimes 和 never。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_j104",
+    "name": "How often 问频率",
+    "description": "能用 How often 提问，并用 once、twice 或 hardly ever 回答。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_j105",
+    "name": "谈论锻炼频率",
+    "description": "能询问别人的习惯，并说出自己的频率。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_j106",
+    "name": "读锻炼调查",
+    "description": "读一段调查，找出谁运动得多。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_j027",
+    "name": "食物",
+    "description": "认读 banana、hamburger、salad 和 ice-cream。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_j028",
+    "name": "可数与不可数名词",
+    "description": "能区分可数名词和不可数名词，并选用 a、an 或 some。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_j248",
+    "name": "选择疑问句",
+    "description": "用 or 连接两个选项提问，回答时直接选一项。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_j030",
+    "name": "谈论食物",
+    "description": "能询问和表达对食物的喜好。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_j031",
+    "name": "读饮食短文",
+    "description": "读一段饮食短文，找出人物的喜好。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_j083",
+    "name": "点餐食物",
+    "description": "认读 noodle、mutton、cabbage 和 dumpling。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_j084",
+    "name": "would like",
+    "description": "能用 would like 点餐，并区分 some 和 any。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_j085",
+    "name": "点餐用语",
+    "description": "能在餐馆点餐并询问种类。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_j086",
+    "name": "读点餐对话",
+    "description": "读一段点餐对话，找出食物和碗的大小。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_j067",
+    "name": "正在进行的活动",
+    "description": "认读 newspaper、soup、movie 和 just。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_j068",
+    "name": "现在进行时的构成",
+    "description": "能用 am、is、are 加动词 -ing 描述正在做的事。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_j069",
+    "name": "询问正在做什么",
+    "description": "能打电话询问对方正在做什么。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_j070",
+    "name": "读正在发生的事",
+    "description": "读一段现在进行时短文，找出每个人正在做什么。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_j071",
+    "name": "天气",
+    "description": "认读 rain、windy、cloudy 和 sunny。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_j073",
+    "name": "谈论天气",
+    "description": "能询问天气，并描述正在下雨或出太阳。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_j074",
+    "name": "读天气消息",
+    "description": "读一段天气短文，找出各地天气。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_j087",
+    "name": "旅行活动",
+    "description": "认读 museum、farm、fire 和 flower。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_j088",
+    "name": "was 与 were",
+    "description": "能用 was 和 were 谈论过去。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_j089",
+    "name": "规则动词过去式",
+    "description": "能写出规则动词的过去式。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_j090",
+    "name": "过去式 ed 的读音",
+    "description": "能分辨 -ed 读 /t/、/d/ 还是 /ɪd/。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "语音"
+  },
+  {
+    "id": "cne_j091",
+    "name": "谈论一次旅行",
+    "description": "能询问旅行怎么样，并说出做了什么。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_j092",
+    "name": "读旅行日记",
+    "description": "读一篇旅行日记，找出活动和感受。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_j093",
+    "name": "周末活动",
+    "description": "认读 lake、beach、badminton 和 visitor。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_j094",
+    "name": "Did 提问",
+    "description": "能用 Did 询问过去的事，动词用原形。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_j095",
+    "name": "不规则动词过去式",
+    "description": "能写出 go、see、have、do 和 read 的过去式。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_j096",
+    "name": "谈论上周末",
+    "description": "能询问和叙述上周末做的事。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_j097",
+    "name": "读周末日记",
+    "description": "读一篇周末日记，找出活动和同伴。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_j163",
+    "name": "故事用词",
+    "description": "认读 emperor、stupid、stone 和 weak。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_j166",
+    "name": "复述故事",
+    "description": "能用简单过去时讲出故事里的人物和结果。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_j167",
+    "name": "读神话故事",
+    "description": "读一段故事，找出人物做了什么。",
+    "grade": 7,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_j099",
+    "name": "假期地点",
+    "description": "认读 vacation、beach、museum 和 mountain。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_j100",
+    "name": "一般过去时叙述假期",
+    "description": "能用一般过去时说出假期去了哪里、做了什么。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_j249",
+    "name": "不定代词 something 与 anything",
+    "description": "用 someone、something、anything、nothing 等不定代词谈论假期。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_j101",
+    "name": "谈论假期去向",
+    "description": "能询问和回答假期去了哪里。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_j102",
+    "name": "读假期短文",
+    "description": "读一篇假期短文，找出地点和活动。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_j137",
+    "name": "意群停顿",
+    "description": "能按意群停顿，不把一个意思从中间拆开。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "语音"
+  },
+  {
+    "id": "cne_j150",
+    "name": "家务",
+    "description": "认读 chore、rubbish、fold 和 sweep。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_j151",
+    "name": "could 表示请求",
+    "description": "能用 Could you please 礼貌地提出请求。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_j152",
+    "name": "礼貌提出请求",
+    "description": "能请求别人做家务，并礼貌应答。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_j153",
+    "name": "读家务对话",
+    "description": "读一段对话，找出谁要做什么。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_j108",
+    "name": "性格形容词",
+    "description": "认读 outgoing、serious、loud 和 quiet。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_j109",
+    "name": "形容词比较级",
+    "description": "能把形容词变成比较级，包括 -er 和 more。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_j110",
+    "name": "用 than 比较",
+    "description": "能用 than 比较两个人或两件事。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_j250",
+    "name": "as ... as 同级比较",
+    "description": "用 as + 形容词原级 + as 表示「和……一样」，用 not as ... as 表示「不如」。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_j111",
+    "name": "比较两人",
+    "description": "能说出两个人的不同性格或外貌。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_j112",
+    "name": "读人物比较",
+    "description": "读一段比较，判断谁更高、谁更外向。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_j113",
+    "name": "城镇设施",
+    "description": "认读 theater、screen、seat 和 service。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_j114",
+    "name": "形容词最高级",
+    "description": "能用最高级比较三个或三个以上的人或物。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_j115",
+    "name": "谈论最好的地方",
+    "description": "能询问和回答某个地方是不是最好的。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_j116",
+    "name": "读影院介绍",
+    "description": "读一段城镇介绍，找出最好的设施。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_j072",
+    "name": "感叹句",
+    "description": "能用 What 和 How 构成感叹句。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_j129",
+    "name": "烹饪用词",
+    "description": "认读 yogurt、honey、spoon 和 blender。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_j130",
+    "name": "顺序词 first、next、then",
+    "description": "能用顺序词和祈使句说明步骤。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_j131",
+    "name": "说明做法",
+    "description": "能询问食物怎么做，并按顺序回答。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_j132",
+    "name": "读食谱",
+    "description": "读一份食谱，找出材料和顺序。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_j121",
+    "name": "职业打算",
+    "description": "认读 scientist、engineer、pilot 和 college。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_j122",
+    "name": "be going to 表示打算",
+    "description": "能用 be going to 说出已经决定的打算。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_j118",
+    "name": "不定式作宾语",
+    "description": "能在 want、plan、hope 和 expect 后面使用 to 加动词原形。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_j123",
+    "name": "谈论将来打算",
+    "description": "能询问别人长大后想做什么，并说出自己的打算。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_j124",
+    "name": "读计划短文",
+    "description": "读一段计划，找出职业和行动。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_j125",
+    "name": "未来生活",
+    "description": "认读 robot、pollution、prediction 和 future。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_j126",
+    "name": "will 表示将来",
+    "description": "能用 will 预测将来或表达临时决定。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_j127",
+    "name": "预测未来",
+    "description": "能询问别人对未来的看法，并作出预测。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_j128",
+    "name": "读未来预测",
+    "description": "读一段预测，判断将会发生什么。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_j138",
+    "name": "建议用词",
+    "description": "认读 advice、organize、upset 和 careless。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_j139",
+    "name": "if 条件状语从句",
+    "description": "能用 if 引导条件从句，主句用 will，if 从句用一般现在时。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_j140",
+    "name": "用条件句给建议",
+    "description": "能用 if 提醒对方某种做法会带来什么结果。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_j141",
+    "name": "读聚会建议",
+    "description": "读一段建议，找出条件和结果。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_j133",
+    "name": "聚会活动",
+    "description": "认读 invitation、preparation、concert 和 available。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_j134",
+    "name": "用 can 发出邀请",
+    "description": "能用 Can you 邀请别人，并用情态动词回答。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_j135",
+    "name": "接受或拒绝邀请",
+    "description": "能接受邀请，或说明为什么不能去。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_j136",
+    "name": "读邀请函",
+    "description": "读一封邀请，找出时间、地点和谁不能来。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_j117",
+    "name": "电视节目",
+    "description": "认读 sitcom、news、educational 和 cartoon。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_j147",
+    "name": "不定式表示目的",
+    "description": "能用 to 加动词原形说明做某事的目的。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_j119",
+    "name": "谈论想看的节目",
+    "description": "能说出想看什么节目，并询问对方的看法。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_j120",
+    "name": "读节目选择",
+    "description": "读一段对话，找出谁想看什么。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_j142",
+    "name": "身体不适",
+    "description": "认读 headache、stomachache、fever 和 cough。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_j143",
+    "name": "should 表示建议",
+    "description": "能用 should 或 shouldn't 提出建议。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_j251",
+    "name": "反身代词",
+    "description": "用 myself、yourself、himself、herself 等表示「自己」。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_j144",
+    "name": "关心身体",
+    "description": "能询问别人怎么了，并给出简单建议。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_j145",
+    "name": "读健康建议",
+    "description": "读一段对话，找出症状和建议。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_j154",
+    "name": "情绪与压力",
+    "description": "认读 pressure、argue、nervous 和 proper。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_j155",
+    "name": "although 引导让步",
+    "description": "能用 although 连接相反的两层意思，并且不和 but 同时使用。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_j165",
+    "name": "so that 表示目的",
+    "description": "能用 so that 说明目的，从句里常用 can 或 could。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_j156",
+    "name": "用 Why don't you 提建议",
+    "description": "能用 Why don't you 或 Why not 建议别人怎么做。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_j157",
+    "name": "读建议信",
+    "description": "读一封短信，找出问题和建议。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_j168",
+    "name": "地理名称",
+    "description": "认读 desert、ocean、ancient 和 protect。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_j169",
+    "name": "比较级与最高级的选用",
+    "description": "能根据是两者还是三者以上，选用比较级或最高级。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_j170",
+    "name": "陈述地理事实",
+    "description": "能用事实句说出地理事物有多大、多高。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_j171",
+    "name": "读地理短文",
+    "description": "读一段地理短文，找出最高或最长的事物。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_j172",
+    "name": "选词补全短文",
+    "description": "能根据上下文选择意思和语法都通顺的词。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_j158",
+    "name": "暴风雨",
+    "description": "认读 rainstorm、alarm、flashlight 和 wind。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_j159",
+    "name": "过去进行时",
+    "description": "能用 was 或 were 加动词的 -ing 形式，描述过去某时正在做的事。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_j160",
+    "name": "when 与 while",
+    "description": "能用 when 连接一个短暂动作，用 while 连接一段正在进行的动作。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_j161",
+    "name": "描述当时的动作",
+    "description": "能询问过去某一时刻正在做什么。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_j162",
+    "name": "读暴风雨故事",
+    "description": "读一段故事，找出暴风雨来时人们正在做什么。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_j224",
+    "name": "社交习俗",
+    "description": "认读 bow、kiss、greet 和 manner。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_j164",
+    "name": "unless 表示除非",
+    "description": "能用 unless 表示如果不，从句用一般现在时。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_j225",
+    "name": "be supposed to",
+    "description": "能用 be supposed to 表示按习俗或规则应该做的事。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_j226",
+    "name": "说明该怎么做",
+    "description": "能介绍一个地方见面时该怎么打招呼。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_j227",
+    "name": "读习俗说明",
+    "description": "读一段习俗说明，找出该做和不该做的事。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_j173",
+    "name": "书籍与阅读",
+    "description": "认读 treasure、island、classic 和 page。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_j174",
+    "name": "现在完成时",
+    "description": "能用 have 或 has 加过去分词，表示到现在为止已经发生的事。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_j175",
+    "name": "already 与 yet",
+    "description": "能在肯定句中用 already，在疑问句和否定句中用 yet。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_j176",
+    "name": "谈论读过的书",
+    "description": "能询问别人是否已经读过某本书。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_j177",
+    "name": "读阅读记录",
+    "description": "读一段阅读记录，判断谁已经读完。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_j178",
+    "name": "场馆经历",
+    "description": "认读 camera、progress、unusual 和 collect。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_j179",
+    "name": "ever 与 never",
+    "description": "能用 ever 询问是否曾经做过，用 never 表示从未做过。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_j180",
+    "name": "been 与 gone",
+    "description": "能区分 has been to（去过并已回来）和 has gone to（去了尚未回来）。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_j181",
+    "name": "询问去过哪里",
+    "description": "能询问别人的经历，并说出自己去过哪里。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_j182",
+    "name": "读场馆经历",
+    "description": "读一段经历，区分去过和正在那里。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_j146",
+    "name": "志愿服务",
+    "description": "认读 volunteer、lonely、sign 和 notice。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_j148",
+    "name": "主动提供帮助",
+    "description": "能提出帮忙，并说明能做什么。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_j149",
+    "name": "读志愿活动",
+    "description": "读一则通知，找出时间和需要做的事。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_j183",
+    "name": "旧物与回忆",
+    "description": "认读 scarf、soft、yard 和 honest。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_j184",
+    "name": "for 与 since",
+    "description": "能用 for 加一段时间，用 since 加过去的起点。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_j185",
+    "name": "谈论拥有多久",
+    "description": "能询问一件物品拥有了多久，并回答。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_j186",
+    "name": "读旧物故事",
+    "description": "读一段回忆，找出拥有的时间和原因。",
+    "grade": 8,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_j200",
+    "name": "今昔变化",
+    "description": "认读 humorous、silent、score 和 background。",
+    "grade": 9,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_j252",
+    "name": "一般过去时与现在完成时",
+    "description": "区分一般过去时（过去某时）和现在完成时（到现在的变化或经历）。",
+    "grade": 9,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_j201",
+    "name": "used to 表示过去习惯",
+    "description": "能用 used to 加动词原形表示过去常常、现在不再如此。",
+    "grade": 9,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_j202",
+    "name": "比较过去和现在",
+    "description": "能说出自己或别人过去什么样、现在什么样。",
+    "grade": 9,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_j203",
+    "name": "读变化短文",
+    "description": "读一段变化，对比过去和现在。",
+    "grade": 9,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_j253",
+    "name": "It is ... (for sb) to do",
+    "description": "用形式主语 it 加 (for/of sb) to do 评价做某事。",
+    "grade": 9,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_j187",
+    "name": "学习方法",
+    "description": "认读 pronunciation、expression、repeat 和 patient。",
+    "grade": 9,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_j188",
+    "name": "by 加动名词",
+    "description": "能用 by 加动词的 -ing 形式说明做事方式。",
+    "grade": 9,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_j189",
+    "name": "交流学习方法",
+    "description": "能询问别人怎么学，并介绍自己的方法。",
+    "grade": 9,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_j190",
+    "name": "读学习建议",
+    "description": "读一段学习建议，找出方法和结果。",
+    "grade": 9,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_j192",
+    "name": "that 引导宾语从句",
+    "description": "能用 that 连接看法和后面的陈述句，that 可以省略。",
+    "grade": 9,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_j193",
+    "name": "if 与 whether 宾语从句",
+    "description": "能用 if 或 whether 引导宾语从句，从句用陈述语序。",
+    "grade": 9,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_j196",
+    "name": "公共场所",
+    "description": "认读 restroom、stamp、postcard 和 politely。",
+    "grade": 9,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_j197",
+    "name": "疑问词宾语从句",
+    "description": "能把特殊疑问句改成陈述语序，放进宾语从句。",
+    "grade": 9,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_j198",
+    "name": "礼貌问路",
+    "description": "能礼貌地问路，并听懂直接问句和间接问句。",
+    "grade": 9,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_j199",
+    "name": "读问路对话",
+    "description": "读一段问路对话，找出地点。",
+    "grade": 9,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_j204",
+    "name": "材料",
+    "description": "认读 cotton、steel、produce 和 widely。",
+    "grade": 9,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_j205",
+    "name": "一般现在时被动语态",
+    "description": "能用 am、is、are 加过去分词表示现在的被动。",
+    "grade": 9,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_j206",
+    "name": "询问由什么制成",
+    "description": "能询问物品的材料和产地。",
+    "grade": 9,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_j207",
+    "name": "读产品介绍",
+    "description": "读一段介绍，找出材料和产地。",
+    "grade": 9,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_j208",
+    "name": "发明物",
+    "description": "认读 inventor、mention、website 和 daily。",
+    "grade": 9,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_j209",
+    "name": "一般过去时被动语态",
+    "description": "能用 was 或 were 加过去分词表示过去的被动。",
+    "grade": 9,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_j210",
+    "name": "询问发明时间",
+    "description": "能询问某物是何时、被谁发明的。",
+    "grade": 9,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_j211",
+    "name": "读发明介绍",
+    "description": "读一段发明介绍，找出发明者和用途。",
+    "grade": 9,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_j255",
+    "name": "太空探索词汇",
+    "description": "认读 astronaut、spaceship、universe、explore、launch。",
+    "grade": 9,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_j254",
+    "name": "一般将来时的被动语态",
+    "description": "用 will be + 过去分词表示将来被做的事。",
+    "grade": 9,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_j220",
+    "name": "音乐类型",
+    "description": "认读 prefer、lyrics、Australian 和 electronic。",
+    "grade": 9,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_j221",
+    "name": "定语从句",
+    "description": "能用 that、who 或 which 修饰前面的人或物。",
+    "grade": 9,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_j222",
+    "name": "说明喜欢的音乐",
+    "description": "能说出自己喜欢什么音乐，并说明原因。",
+    "grade": 9,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_j223",
+    "name": "读音乐偏好",
+    "description": "读一段偏好，找出谁喜欢什么音乐。",
+    "grade": 9,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_j257",
+    "name": "体育赛事词汇",
+    "description": "认读 Olympics、medal、champion、athlete、competition。",
+    "grade": 9,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_j256",
+    "name": "主谓一致",
+    "description": "根据主语的单复数和意义决定谓语动词形式。",
+    "grade": 9,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_j191",
+    "name": "节日食物",
+    "description": "认读 mooncake、lantern、stranger 和 relative。",
+    "grade": 9,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_j194",
+    "name": "谈论节日",
+    "description": "能说出节日吃什么、做什么。",
+    "grade": 9,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_j195",
+    "name": "读中秋短文",
+    "description": "读一段节日短文，找出食物和活动。",
+    "grade": 9,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_j212",
+    "name": "青少年规则",
+    "description": "认读 license、safety、society 和 choice。",
+    "grade": 9,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_j213",
+    "name": "be allowed to",
+    "description": "能用 be allowed to 表示被允许做某事。",
+    "grade": 9,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_j214",
+    "name": "讨论是否允许",
+    "description": "能对校规发表同意或不同意的看法。",
+    "grade": 9,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_j215",
+    "name": "读规则意见",
+    "description": "读一段讨论，找出谁被允许做什么。",
+    "grade": 9,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_j216",
+    "name": "物品主人",
+    "description": "认读 whose、attend、valuable 和 picnic。",
+    "grade": 9,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_j217",
+    "name": "must 表示推测",
+    "description": "能用 must 表示很有把握的肯定推测，用 can't 表示否定推测。",
+    "grade": 9,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_j218",
+    "name": "推测物品归属",
+    "description": "能根据线索推测东西是谁的。",
+    "grade": 9,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_j219",
+    "name": "读推测短文",
+    "description": "读一段推理，找出物品的主人。",
+    "grade": 9,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_j228",
+    "name": "情绪反应",
+    "description": "认读 friendship、king、pale 和 queen。",
+    "grade": 9,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_j229",
+    "name": "make 加宾语加动词原形",
+    "description": "能用 make somebody do 或 make somebody 加形容词。",
+    "grade": 9,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_j230",
+    "name": "表达电影感受",
+    "description": "能说出一部电影让自己有什么感受。",
+    "grade": 9,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_j231",
+    "name": "读观后感",
+    "description": "读一段观后感，找出电影给人的感受。",
+    "grade": 9,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_j232",
+    "name": "意外事件",
+    "description": "认读 unexpected、backpack、block 和 burn。",
+    "grade": 9,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_j233",
+    "name": "过去完成时",
+    "description": "能用 had 加过去分词，表示在过去某一动作之前已经发生的事。",
+    "grade": 9,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_j234",
+    "name": "叙述意外经过",
+    "description": "能按先后顺序说出一件意外。",
+    "grade": 9,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_j235",
+    "name": "读意外故事",
+    "description": "读一段意外，判断哪件事发生得更早。",
+    "grade": 9,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_j236",
+    "name": "环境保护",
+    "description": "认读 litter、bottom、coal 和 plastic。",
+    "grade": 9,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_j237",
+    "name": "时态选择",
+    "description": "能根据时间状语在现在、过去、将来、进行和完成时之间选择。",
+    "grade": 9,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_j238",
+    "name": "谈论环保做法",
+    "description": "能说出为保护环境可以做的事。",
+    "grade": 9,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_j239",
+    "name": "读环保倡议",
+    "description": "读一段倡议，找出问题和做法。",
+    "grade": 9,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_j240",
+    "name": "完形填空",
+    "description": "能根据上下文补全短文中的词。",
+    "grade": 9,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "cne_j241",
+    "name": "毕业回忆",
+    "description": "认读 survey、standard、graduate 和 ceremony。",
+    "grade": 9,
+    "kind": "knowledge",
+    "domain": "词汇"
+  },
+  {
+    "id": "cne_j242",
+    "name": "动名词与不定式",
+    "description": "能区分动词后面接 to do 还是 doing。",
+    "grade": 9,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_j243",
+    "name": "反意疑问句",
+    "description": "能在陈述句后加上意思相反的简短问句。",
+    "grade": 9,
+    "kind": "knowledge",
+    "domain": "语法"
+  },
+  {
+    "id": "cne_j244",
+    "name": "回忆学校生活",
+    "description": "能在毕业时回顾学校生活。",
+    "grade": 9,
+    "kind": "knowledge",
+    "domain": "日常表达"
+  },
+  {
+    "id": "cne_j245",
+    "name": "书面表达要点",
+    "description": "能选出涵盖全部要点、人称和时态都正确的句子。",
+    "grade": 9,
+    "kind": "knowledge",
+    "domain": "读写"
+  },
+  {
+    "id": "ERR.unknown",
+    "name": "错误原因无法判断",
+    "description": "证据不足，不推断潜在原因",
+    "kind": "error"
+  },
+  {
+    "id": "ERR.spelling",
+    "name": "拼写错误",
+    "description": "目标单词字母顺序或数量错误",
+    "kind": "error"
+  },
+  {
+    "id": "ERR.meaning",
+    "name": "词义选择错误",
+    "description": "词汇含义不符合题目语境",
+    "kind": "error"
+  },
+  {
+    "id": "ERR.word_class",
+    "name": "词性选择错误",
+    "description": "所选词性不符合句法位置",
+    "kind": "error"
+  },
+  {
+    "id": "ERR.verb_form",
+    "name": "动词形式错误",
+    "description": "动词屈折或非谓语形式不符合结构",
+    "kind": "error"
+  },
+  {
+    "id": "ERR.tense",
+    "name": "时态选择错误",
+    "description": "所用时态不符合时间语境",
+    "kind": "error"
+  },
+  {
+    "id": "ERR.number",
+    "name": "单复数错误",
+    "description": "名词数量形式不匹配",
+    "kind": "error"
+  },
+  {
+    "id": "ERR.agreement",
+    "name": "主谓一致错误",
+    "description": "主语与谓语形式不一致",
+    "kind": "error"
+  },
+  {
+    "id": "ERR.preposition",
+    "name": "介词错误",
+    "description": "介词不符合语境或结构",
+    "kind": "error"
+  },
+  {
+    "id": "ERR.article",
+    "name": "冠词错误",
+    "description": "冠词缺失、冗余或选择不当",
+    "kind": "error"
+  },
+  {
+    "id": "ERR.collocation",
+    "name": "搭配错误",
+    "description": "词块组合不符合常用结构",
+    "kind": "error"
+  },
+  {
+    "id": "ERR.word_order",
+    "name": "语序错误",
+    "description": "成分排列不符合目标结构",
+    "kind": "error"
+  },
+  {
+    "id": "ERR.omission",
+    "name": "成分遗漏",
+    "description": "缺少必要的句子成分",
+    "kind": "error"
+  },
+  {
+    "id": "ERR.addition",
+    "name": "成分冗余",
+    "description": "出现不必要的成分",
+    "kind": "error"
+  },
+  {
+    "id": "ERR.capitalization",
+    "name": "大小写错误",
+    "description": "不符合大小写规则",
+    "kind": "error"
+  },
+  {
+    "id": "ERR.punctuation",
+    "name": "标点错误",
+    "description": "缺少或误用标点",
+    "kind": "error"
+  },
+  {
+    "id": "ERR.locating",
+    "name": "信息定位错误",
+    "description": "作答证据显示引用了错误的信息位置",
+    "kind": "error"
+  },
+  {
+    "id": "ERR.interpretation",
+    "name": "语义理解错误",
+    "description": "作答证据显示对文本语义理解不符",
+    "kind": "error"
+  },
+  {
+    "id": "ERR.inference",
+    "name": "推断错误",
+    "description": "作答推论缺乏文本依据或与证据冲突",
+    "kind": "error"
+  },
+  {
+    "id": "ERR.context",
+    "name": "语境表达错误",
+    "description": "回答与明确的交际语境不匹配",
+    "kind": "error"
+  },
+  {
+    "id": "ERR.blank",
+    "name": "未作答",
+    "description": "题目无有效学生作答",
+    "kind": "error"
+  },
+  {
+    "id": "ERR.task",
+    "name": "任务要求未满足",
+    "description": "明确的写作或题目要求未完成",
+    "kind": "error"
+  }
+]
